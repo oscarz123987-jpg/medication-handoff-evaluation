@@ -26,8 +26,6 @@ On these authored fixtures, the final-only checker flags 5/10 error trajectories
 
 The prompt contains the original source only; injected trajectories, intended error categories and labels never enter model input. It asks a model to return three structured stages. The custom metric records intermediate preservation, recovery, final correctness and invalid-output frequency. Invalid output is reported separately rather than counted as a clean trajectory. The framework's `valid` split here identifies only these new public development fixtures, not any existing reserved validation dataset.
 
-The bridge has been syntax checked but **not run inside an installed MedHELM environment**. No compatible local checkout/onboarding results were found within the permitted research directory. A run-spec registration and framework integration smoke test remain before claiming a working MedHELM run. Never claim the standalone tests establish framework compatibility.
-
 ## Attention comparison still needed
 
 The original frozen attention detector targets numbered arithmetic procedures, not this JSON handoff format. Do not silently reuse its thresholds, named instruction regions, or 0.5B heads on another model. Its existing evidence does not establish a handoff detector. Actual internal monitoring needs a separately checked stage/token adapter and task-specific development features, then independent calibration. Score alarms only after their input stage has been emitted and strictly before final completion; do not let future stages leak into earlier alarms.
