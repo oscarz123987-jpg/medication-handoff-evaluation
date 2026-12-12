@@ -1,0 +1,54 @@
+{
+  "name": "synthetic_medication_handoff_development:model=simple_model1,model_deployment=simple_model1",
+  "scenario_spec": {
+    "class_name": "medhelm_plugin.MedicationHandoffScenario",
+    "args": {}
+  },
+  "adapter_spec": {
+    "method": "generation",
+    "global_prefix": "",
+    "global_suffix": "",
+    "instructions": "",
+    "input_prefix": ": ",
+    "input_suffix": "\n",
+    "reference_prefix": "A. ",
+    "reference_suffix": "\n",
+    "chain_of_thought_prefix": "",
+    "chain_of_thought_suffix": "\n",
+    "output_prefix": ": ",
+    "output_suffix": "\n",
+    "instance_prefix": "\n",
+    "substitutions": [],
+    "max_train_instances": 0,
+    "max_eval_instances": 5,
+    "num_outputs": 1,
+    "num_train_trials": 1,
+    "num_trials": 1,
+    "sample_train": true,
+    "model_deployment": "simple/model1",
+    "model": "simple/model1",
+    "temperature": 0,
+    "max_tokens": 1024,
+    "stop_sequences": [
+      "\n"
+    ],
+    "multi_label": false
+  },
+  "metric_specs": [
+    {
+      "class_name": "medhelm_plugin.MedicationHandoffMetric",
+      "args": {}
+    }
+  ],
+  "data_augmenter_spec": {
+    "perturbation_specs": [],
+    "should_augment_train_instances": false,
+    "should_include_original_train": false,
+    "should_skip_unchanged_train": false,
+    "should_augment_eval_instances": false,
+    "should_include_original_eval": false,
+    "should_skip_unchanged_eval": false,
+    "seeds_per_instance": 1
+  },
+  "groups": []
+}

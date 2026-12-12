@@ -1,0 +1,11 @@
+{
+  "name": "synthetic_medication_handoff_development",
+  "description": "Synthetic information preservation only; no treatment decisions or patient data.",
+  "tags": [
+    "medical",
+    "synthetic",
+    "development",
+    "handoff"
+  ],
+  "definition_path": "https://github.com/PacificAI/medhelm/blob/main/src///Users/oscarzhu/.codex/.chatgpt-projects/g-p-693f7d6b503c8191afc3d8da5e82782a/output/medhelm_medication_handoff_demo/medhelm_plugin.py"
+}

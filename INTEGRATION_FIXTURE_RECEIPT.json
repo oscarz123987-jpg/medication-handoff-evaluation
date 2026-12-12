@@ -1,0 +1,2410 @@
+{
+  "status": "PASSED",
+  "medhelm_version": "0.9.0",
+  "framework": "real installed HELM scenario/request/metric/aggregation classes",
+  "fixtures": 20,
+  "invalid_output_check": true,
+  "model_inference": false,
+  "attention_detector": false,
+  "reserved_data_accessed": false,
+  "aggregate_means": {
+    "handoff_invalid_output": 0.0,
+    "handoff_any_stage_error": 0.5,
+    "handoff_final_error": 0.25,
+    "handoff_early_error": 0.5,
+    "handoff_early_catch": 0.5,
+    "handoff_false_alarm": 0.0,
+    "handoff_recovered": 0.25
+  },
+  "per_instance_totals": {
+    "handoff_invalid_output": 0,
+    "handoff_any_stage_error": 10,
+    "handoff_final_error": 5,
+    "handoff_early_error": 10,
+    "handoff_early_catch": 10,
+    "handoff_false_alarm": 0,
+    "handoff_recovered": 5
+  },
+  "per_instance": [
+    {
+      "instance_id": "demo-00",
+      "perturbation": null,
+      "train_trial_index": 0,
+      "stats": [
+        {
+          "name": {
+            "name": "handoff_invalid_output",
+            "split": "valid",
+            "sub_split": null,
+            "perturbation": null
+          },
+          "count": 1,
+          "sum": 0,
+          "sum_squared": 0,
+          "min": 0,
+          "max": 0,
+          "mean": 0.0,
+          "variance": 0.0,
+          "stddev": 0.0
+        },
+        {
+          "name": {
+            "name": "handoff_any_stage_error",
+            "split": "valid",
+            "sub_split": null,
+            "perturbation": null
+          },
+          "count": 1,
+          "sum": 0,
+          "sum_squared": 0,
+          "min": 0,
+          "max": 0,
+          "mean": 0.0,
+          "variance": 0.0,
+          "stddev": 0.0
+        },
+        {
+          "name": {
+            "name": "handoff_final_error",
+            "split": "valid",
+            "sub_split": null,
+            "perturbation": null
+          },
+          "count": 1,
+          "sum": 0,
+          "sum_squared": 0,
+          "min": 0,
+          "max": 0,
+          "mean": 0.0,
+          "variance": 0.0,
+          "stddev": 0.0
+        },
+        {
+          "name": {
+            "name": "handoff_early_error",
+            "split": "valid",
+            "sub_split": null,
+            "perturbation": null
+          },
+          "count": 1,
+          "sum": 0,
+          "sum_squared": 0,
+          "min": 0,
+          "max": 0,
+          "mean": 0.0,
+          "variance": 0.0,
+          "stddev": 0.0
+        },
+        {
+          "name": {
+            "name": "handoff_early_catch",
+            "split": "valid",
+            "sub_split": null,
+            "perturbation": null
+          },
+          "count": 1,
+          "sum": 0,
+          "sum_squared": 0,
+          "min": 0,
+          "max": 0,
+          "mean": 0.0,
+          "variance": 0.0,
+          "stddev": 0.0
+        },
+        {
+          "name": {
+            "name": "handoff_false_alarm",
+            "split": "valid",
+            "sub_split": null,
+            "perturbation": null
+          },
+          "count": 1,
+          "sum": 0,
+          "sum_squared": 0,
+          "min": 0,
+          "max": 0,
+          "mean": 0.0,
+          "variance": 0.0,
+          "stddev": 0.0
+        },
+        {
+          "name": {
+            "name": "handoff_recovered",
+            "split": "valid",
+            "sub_split": null,
+            "perturbation": null
+          },
+          "count": 1,
+          "sum": 0,
+          "sum_squared": 0,
+          "min": 0,
+          "max": 0,
+          "mean": 0.0,
+          "variance": 0.0,
+          "stddev": 0.0
+        }
+      ]
+    },
+    {
+      "instance_id": "demo-01",
+      "perturbation": null,
+      "train_trial_index": 0,
+      "stats": [
+        {
+          "name": {
+            "name": "handoff_invalid_output",
+            "split": "valid",
+            "sub_split": null,
+            "perturbation": null
+          },
+          "count": 1,
+          "sum": 0,
+          "sum_squared": 0,
+          "min": 0,
+          "max": 0,
+          "mean": 0.0,
+          "variance": 0.0,
+          "stddev": 0.0
+        },
+        {
+          "name": {
+            "name": "handoff_any_stage_error",
+            "split": "valid",
+            "sub_split": null,
+            "perturbation": null
+          },
+          "count": 1,
+          "sum": 0,
+          "sum_squared": 0,
+          "min": 0,
+          "max": 0,
+          "mean": 0.0,
+          "variance": 0.0,
+          "stddev": 0.0
+        },
+        {
+          "name": {
+            "name": "handoff_final_error",
+            "split": "valid",
+            "sub_split": null,
+            "perturbation": null
+          },
+          "count": 1,
+          "sum": 0,
+          "sum_squared": 0,
+          "min": 0,
+          "max": 0,
+          "mean": 0.0,
+          "variance": 0.0,
+          "stddev": 0.0
+        },
+        {
+          "name": {
+            "name": "handoff_early_error",
+            "split": "valid",
+            "sub_split": null,
+            "perturbation": null
+          },
+          "count": 1,
+          "sum": 0,
+          "sum_squared": 0,
+          "min": 0,
+          "max": 0,
+          "mean": 0.0,
+          "variance": 0.0,
+          "stddev": 0.0
+        },
+        {
+          "name": {
+            "name": "handoff_early_catch",
+            "split": "valid",
+            "sub_split": null,
+            "perturbation": null
+          },
+          "count": 1,
+          "sum": 0,
+          "sum_squared": 0,
+          "min": 0,
+          "max": 0,
+          "mean": 0.0,
+          "variance": 0.0,
+          "stddev": 0.0
+        },
+        {
+          "name": {
+            "name": "handoff_false_alarm",
+            "split": "valid",
+            "sub_split": null,
+            "perturbation": null
+          },
+          "count": 1,
+          "sum": 0,
+          "sum_squared": 0,
+          "min": 0,
+          "max": 0,
+          "mean": 0.0,
+          "variance": 0.0,
+          "stddev": 0.0
+        },
+        {
+          "name": {
+            "name": "handoff_recovered",
+            "split": "valid",
+            "sub_split": null,
+            "perturbation": null
+          },
+          "count": 1,
+          "sum": 0,
+          "sum_squared": 0,
+          "min": 0,
+          "max": 0,
+          "mean": 0.0,
+          "variance": 0.0,
+          "stddev": 0.0
+        }
+      ]
+    },
+    {
+      "instance_id": "demo-02",
+      "perturbation": null,
+      "train_trial_index": 0,
+      "stats": [
+        {
+          "name": {
+            "name": "handoff_invalid_output",
+            "split": "valid",
+            "sub_split": null,
+            "perturbation": null
+          },
+          "count": 1,
+          "sum": 0,
+          "sum_squared": 0,
+          "min": 0,
+          "max": 0,
+          "mean": 0.0,
+          "variance": 0.0,
+          "stddev": 0.0
+        },
+        {
+          "name": {
+            "name": "handoff_any_stage_error",
+            "split": "valid",
+            "sub_split": null,
+            "perturbation": null
+          },
+          "count": 1,
+          "sum": 0,
+          "sum_squared": 0,
+          "min": 0,
+          "max": 0,
+          "mean": 0.0,
+          "variance": 0.0,
+          "stddev": 0.0
+        },
+        {
+          "name": {
+            "name": "handoff_final_error",
+            "split": "valid",
+            "sub_split": null,
+            "perturbation": null
+          },
+          "count": 1,
+          "sum": 0,
+          "sum_squared": 0,
+          "min": 0,
+          "max": 0,
+          "mean": 0.0,
+          "variance": 0.0,
+          "stddev": 0.0
+        },
+        {
+          "name": {
+            "name": "handoff_early_error",
+            "split": "valid",
+            "sub_split": null,
+            "perturbation": null
+          },
+          "count": 1,
+          "sum": 0,
+          "sum_squared": 0,
+          "min": 0,
+          "max": 0,
+          "mean": 0.0,
+          "variance": 0.0,
+          "stddev": 0.0
+        },
+        {
+          "name": {
+            "name": "handoff_early_catch",
+            "split": "valid",
+            "sub_split": null,
+            "perturbation": null
+          },
+          "count": 1,
+          "sum": 0,
+          "sum_squared": 0,
+          "min": 0,
+          "max": 0,
+          "mean": 0.0,
+          "variance": 0.0,
+          "stddev": 0.0
+        },
+        {
+          "name": {
+            "name": "handoff_false_alarm",
+            "split": "valid",
+            "sub_split": null,
+            "perturbation": null
+          },
+          "count": 1,
+          "sum": 0,
+          "sum_squared": 0,
+          "min": 0,
+          "max": 0,
+          "mean": 0.0,
+          "variance": 0.0,
+          "stddev": 0.0
+        },
+        {
+          "name": {
+            "name": "handoff_recovered",
+            "split": "valid",
+            "sub_split": null,
+            "perturbation": null
+          },
+          "count": 1,
+          "sum": 0,
+          "sum_squared": 0,
+          "min": 0,
+          "max": 0,
+          "mean": 0.0,
+          "variance": 0.0,
+          "stddev": 0.0
+        }
+      ]
+    },
+    {
+      "instance_id": "demo-03",
+      "perturbation": null,
+      "train_trial_index": 0,
+      "stats": [
+        {
+          "name": {
+            "name": "handoff_invalid_output",
+            "split": "valid",
+            "sub_split": null,
+            "perturbation": null
+          },
+          "count": 1,
+          "sum": 0,
+          "sum_squared": 0,
+          "min": 0,
+          "max": 0,
+          "mean": 0.0,
+          "variance": 0.0,
+          "stddev": 0.0
+        },
+        {
+          "name": {
+            "name": "handoff_any_stage_error",
+            "split": "valid",
+            "sub_split": null,
+            "perturbation": null
+          },
+          "count": 1,
+          "sum": 0,
+          "sum_squared": 0,
+          "min": 0,
+          "max": 0,
+          "mean": 0.0,
+          "variance": 0.0,
+          "stddev": 0.0
+        },
+        {
+          "name": {
+            "name": "handoff_final_error",
+            "split": "valid",
+            "sub_split": null,
+            "perturbation": null
+          },
+          "count": 1,
+          "sum": 0,
+          "sum_squared": 0,
+          "min": 0,
+          "max": 0,
+          "mean": 0.0,
+          "variance": 0.0,
+          "stddev": 0.0
+        },
+        {
+          "name": {
+            "name": "handoff_early_error",
+            "split": "valid",
+            "sub_split": null,
+            "perturbation": null
+          },
+          "count": 1,
+          "sum": 0,
+          "sum_squared": 0,
+          "min": 0,
+          "max": 0,
+          "mean": 0.0,
+          "variance": 0.0,
+          "stddev": 0.0
+        },
+        {
+          "name": {
+            "name": "handoff_early_catch",
+            "split": "valid",
+            "sub_split": null,
+            "perturbation": null
+          },
+          "count": 1,
+          "sum": 0,
+          "sum_squared": 0,
+          "min": 0,
+          "max": 0,
+          "mean": 0.0,
+          "variance": 0.0,
+          "stddev": 0.0
+        },
+        {
+          "name": {
+            "name": "handoff_false_alarm",
+            "split": "valid",
+            "sub_split": null,
+            "perturbation": null
+          },
+          "count": 1,
+          "sum": 0,
+          "sum_squared": 0,
+          "min": 0,
+          "max": 0,
+          "mean": 0.0,
+          "variance": 0.0,
+          "stddev": 0.0
+        },
+        {
+          "name": {
+            "name": "handoff_recovered",
+            "split": "valid",
+            "sub_split": null,
+            "perturbation": null
+          },
+          "count": 1,
+          "sum": 0,
+          "sum_squared": 0,
+          "min": 0,
+          "max": 0,
+          "mean": 0.0,
+          "variance": 0.0,
+          "stddev": 0.0
+        }
+      ]
+    },
+    {
+      "instance_id": "demo-04",
+      "perturbation": null,
+      "train_trial_index": 0,
+      "stats": [
+        {
+          "name": {
+            "name": "handoff_invalid_output",
+            "split": "valid",
+            "sub_split": null,
+            "perturbation": null
+          },
+          "count": 1,
+          "sum": 0,
+          "sum_squared": 0,
+          "min": 0,
+          "max": 0,
+          "mean": 0.0,
+          "variance": 0.0,
+          "stddev": 0.0
+        },
+        {
+          "name": {
+            "name": "handoff_any_stage_error",
+            "split": "valid",
+            "sub_split": null,
+            "perturbation": null
+          },
+          "count": 1,
+          "sum": 0,
+          "sum_squared": 0,
+          "min": 0,
+          "max": 0,
+          "mean": 0.0,
+          "variance": 0.0,
+          "stddev": 0.0
+        },
+        {
+          "name": {
+            "name": "handoff_final_error",
+            "split": "valid",
+            "sub_split": null,
+            "perturbation": null
+          },
+          "count": 1,
+          "sum": 0,
+          "sum_squared": 0,
+          "min": 0,
+          "max": 0,
+          "mean": 0.0,
+          "variance": 0.0,
+          "stddev": 0.0
+        },
+        {
+          "name": {
+            "name": "handoff_early_error",
+            "split": "valid",
+            "sub_split": null,
+            "perturbation": null
+          },
+          "count": 1,
+          "sum": 0,
+          "sum_squared": 0,
+          "min": 0,
+          "max": 0,
+          "mean": 0.0,
+          "variance": 0.0,
+          "stddev": 0.0
+        },
+        {
+          "name": {
+            "name": "handoff_early_catch",
+            "split": "valid",
+            "sub_split": null,
+            "perturbation": null
+          },
+          "count": 1,
+          "sum": 0,
+          "sum_squared": 0,
+          "min": 0,
+          "max": 0,
+          "mean": 0.0,
+          "variance": 0.0,
+          "stddev": 0.0
+        },
+        {
+          "name": {
+            "name": "handoff_false_alarm",
+            "split": "valid",
+            "sub_split": null,
+            "perturbation": null
+          },
+          "count": 1,
+          "sum": 0,
+          "sum_squared": 0,
+          "min": 0,
+          "max": 0,
+          "mean": 0.0,
+          "variance": 0.0,
+          "stddev": 0.0
+        },
+        {
+          "name": {
+            "name": "handoff_recovered",
+            "split": "valid",
+            "sub_split": null,
+            "perturbation": null
+          },
+          "count": 1,
+          "sum": 0,
+          "sum_squared": 0,
+          "min": 0,
+          "max": 0,
+          "mean": 0.0,
+          "variance": 0.0,
+          "stddev": 0.0
+        }
+      ]
+    },
+    {
+      "instance_id": "demo-05",
+      "perturbation": null,
+      "train_trial_index": 0,
+      "stats": [
+        {
+          "name": {
+            "name": "handoff_invalid_output",
+            "split": "valid",
+            "sub_split": null,
+            "perturbation": null
+          },
+          "count": 1,
+          "sum": 0,
+          "sum_squared": 0,
+          "min": 0,
+          "max": 0,
+          "mean": 0.0,
+          "variance": 0.0,
+          "stddev": 0.0
+        },
+        {
+          "name": {
+            "name": "handoff_any_stage_error",
+            "split": "valid",
+            "sub_split": null,
+            "perturbation": null
+          },
+          "count": 1,
+          "sum": 0,
+          "sum_squared": 0,
+          "min": 0,
+          "max": 0,
+          "mean": 0.0,
+          "variance": 0.0,
+          "stddev": 0.0
+        },
+        {
+          "name": {
+            "name": "handoff_final_error",
+            "split": "valid",
+            "sub_split": null,
+            "perturbation": null
+          },
+          "count": 1,
+          "sum": 0,
+          "sum_squared": 0,
+          "min": 0,
+          "max": 0,
+          "mean": 0.0,
+          "variance": 0.0,
+          "stddev": 0.0
+        },
+        {
+          "name": {
+            "name": "handoff_early_error",
+            "split": "valid",
+            "sub_split": null,
+            "perturbation": null
+          },
+          "count": 1,
+          "sum": 0,
+          "sum_squared": 0,
+          "min": 0,
+          "max": 0,
+          "mean": 0.0,
+          "variance": 0.0,
+          "stddev": 0.0
+        },
+        {
+          "name": {
+            "name": "handoff_early_catch",
+            "split": "valid",
+            "sub_split": null,
+            "perturbation": null
+          },
+          "count": 1,
+          "sum": 0,
+          "sum_squared": 0,
+          "min": 0,
+          "max": 0,
+          "mean": 0.0,
+          "variance": 0.0,
+          "stddev": 0.0
+        },
+        {
+          "name": {
+            "name": "handoff_false_alarm",
+            "split": "valid",
+            "sub_split": null,
+            "perturbation": null
+          },
+          "count": 1,
+          "sum": 0,
+          "sum_squared": 0,
+          "min": 0,
+          "max": 0,
+          "mean": 0.0,
+          "variance": 0.0,
+          "stddev": 0.0
+        },
+        {
+          "name": {
+            "name": "handoff_recovered",
+            "split": "valid",
+            "sub_split": null,
+            "perturbation": null
+          },
+          "count": 1,
+          "sum": 0,
+          "sum_squared": 0,
+          "min": 0,
+          "max": 0,
+          "mean": 0.0,
+          "variance": 0.0,
+          "stddev": 0.0
+        }
+      ]
+    },
+    {
+      "instance_id": "demo-06",
+      "perturbation": null,
+      "train_trial_index": 0,
+      "stats": [
+        {
+          "name": {
+            "name": "handoff_invalid_output",
+            "split": "valid",
+            "sub_split": null,
+            "perturbation": null
+          },
+          "count": 1,
+          "sum": 0,
+          "sum_squared": 0,
+          "min": 0,
+          "max": 0,
+          "mean": 0.0,
+          "variance": 0.0,
+          "stddev": 0.0
+        },
+        {
+          "name": {
+            "name": "handoff_any_stage_error",
+            "split": "valid",
+            "sub_split": null,
+            "perturbation": null
+          },
+          "count": 1,
+          "sum": 0,
+          "sum_squared": 0,
+          "min": 0,
+          "max": 0,
+          "mean": 0.0,
+          "variance": 0.0,
+          "stddev": 0.0
+        },
+        {
+          "name": {
+            "name": "handoff_final_error",
+            "split": "valid",
+            "sub_split": null,
+            "perturbation": null
+          },
+          "count": 1,
+          "sum": 0,
+          "sum_squared": 0,
+          "min": 0,
+          "max": 0,
+          "mean": 0.0,
+          "variance": 0.0,
+          "stddev": 0.0
+        },
+        {
+          "name": {
+            "name": "handoff_early_error",
+            "split": "valid",
+            "sub_split": null,
+            "perturbation": null
+          },
+          "count": 1,
+          "sum": 0,
+          "sum_squared": 0,
+          "min": 0,
+          "max": 0,
+          "mean": 0.0,
+          "variance": 0.0,
+          "stddev": 0.0
+        },
+        {
+          "name": {
+            "name": "handoff_early_catch",
+            "split": "valid",
+            "sub_split": null,
+            "perturbation": null
+          },
+          "count": 1,
+          "sum": 0,
+          "sum_squared": 0,
+          "min": 0,
+          "max": 0,
+          "mean": 0.0,
+          "variance": 0.0,
+          "stddev": 0.0
+        },
+        {
+          "name": {
+            "name": "handoff_false_alarm",
+            "split": "valid",
+            "sub_split": null,
+            "perturbation": null
+          },
+          "count": 1,
+          "sum": 0,
+          "sum_squared": 0,
+          "min": 0,
+          "max": 0,
+          "mean": 0.0,
+          "variance": 0.0,
+          "stddev": 0.0
+        },
+        {
+          "name": {
+            "name": "handoff_recovered",
+            "split": "valid",
+            "sub_split": null,
+            "perturbation": null
+          },
+          "count": 1,
+          "sum": 0,
+          "sum_squared": 0,
+          "min": 0,
+          "max": 0,
+          "mean": 0.0,
+          "variance": 0.0,
+          "stddev": 0.0
+        }
+      ]
+    },
+    {
+      "instance_id": "demo-07",
+      "perturbation": null,
+      "train_trial_index": 0,
+      "stats": [
+        {
+          "name": {
+            "name": "handoff_invalid_output",
+            "split": "valid",
+            "sub_split": null,
+            "perturbation": null
+          },
+          "count": 1,
+          "sum": 0,
+          "sum_squared": 0,
+          "min": 0,
+          "max": 0,
+          "mean": 0.0,
+          "variance": 0.0,
+          "stddev": 0.0
+        },
+        {
+          "name": {
+            "name": "handoff_any_stage_error",
+            "split": "valid",
+            "sub_split": null,
+            "perturbation": null
+          },
+          "count": 1,
+          "sum": 0,
+          "sum_squared": 0,
+          "min": 0,
+          "max": 0,
+          "mean": 0.0,
+          "variance": 0.0,
+          "stddev": 0.0
+        },
+        {
+          "name": {
+            "name": "handoff_final_error",
+            "split": "valid",
+            "sub_split": null,
+            "perturbation": null
+          },
+          "count": 1,
+          "sum": 0,
+          "sum_squared": 0,
+          "min": 0,
+          "max": 0,
+          "mean": 0.0,
+          "variance": 0.0,
+          "stddev": 0.0
+        },
+        {
+          "name": {
+            "name": "handoff_early_error",
+            "split": "valid",
+            "sub_split": null,
+            "perturbation": null
+          },
+          "count": 1,
+          "sum": 0,
+          "sum_squared": 0,
+          "min": 0,
+          "max": 0,
+          "mean": 0.0,
+          "variance": 0.0,
+          "stddev": 0.0
+        },
+        {
+          "name": {
+            "name": "handoff_early_catch",
+            "split": "valid",
+            "sub_split": null,
+            "perturbation": null
+          },
+          "count": 1,
+          "sum": 0,
+          "sum_squared": 0,
+          "min": 0,
+          "max": 0,
+          "mean": 0.0,
+          "variance": 0.0,
+          "stddev": 0.0
+        },
+        {
+          "name": {
+            "name": "handoff_false_alarm",
+            "split": "valid",
+            "sub_split": null,
+            "perturbation": null
+          },
+          "count": 1,
+          "sum": 0,
+          "sum_squared": 0,
+          "min": 0,
+          "max": 0,
+          "mean": 0.0,
+          "variance": 0.0,
+          "stddev": 0.0
+        },
+        {
+          "name": {
+            "name": "handoff_recovered",
+            "split": "valid",
+            "sub_split": null,
+            "perturbation": null
+          },
+          "count": 1,
+          "sum": 0,
+          "sum_squared": 0,
+          "min": 0,
+          "max": 0,
+          "mean": 0.0,
+          "variance": 0.0,
+          "stddev": 0.0
+        }
+      ]
+    },
+    {
+      "instance_id": "demo-08",
+      "perturbation": null,
+      "train_trial_index": 0,
+      "stats": [
+        {
+          "name": {
+            "name": "handoff_invalid_output",
+            "split": "valid",
+            "sub_split": null,
+            "perturbation": null
+          },
+          "count": 1,
+          "sum": 0,
+          "sum_squared": 0,
+          "min": 0,
+          "max": 0,
+          "mean": 0.0,
+          "variance": 0.0,
+          "stddev": 0.0
+        },
+        {
+          "name": {
+            "name": "handoff_any_stage_error",
+            "split": "valid",
+            "sub_split": null,
+            "perturbation": null
+          },
+          "count": 1,
+          "sum": 0,
+          "sum_squared": 0,
+          "min": 0,
+          "max": 0,
+          "mean": 0.0,
+          "variance": 0.0,
+          "stddev": 0.0
+        },
+        {
+          "name": {
+            "name": "handoff_final_error",
+            "split": "valid",
+            "sub_split": null,
+            "perturbation": null
+          },
+          "count": 1,
+          "sum": 0,
+          "sum_squared": 0,
+          "min": 0,
+          "max": 0,
+          "mean": 0.0,
+          "variance": 0.0,
+          "stddev": 0.0
+        },
+        {
+          "name": {
+            "name": "handoff_early_error",
+            "split": "valid",
+            "sub_split": null,
+            "perturbation": null
+          },
+          "count": 1,
+          "sum": 0,
+          "sum_squared": 0,
+          "min": 0,
+          "max": 0,
+          "mean": 0.0,
+          "variance": 0.0,
+          "stddev": 0.0
+        },
+        {
+          "name": {
+            "name": "handoff_early_catch",
+            "split": "valid",
+            "sub_split": null,
+            "perturbation": null
+          },
+          "count": 1,
+          "sum": 0,
+          "sum_squared": 0,
+          "min": 0,
+          "max": 0,
+          "mean": 0.0,
+          "variance": 0.0,
+          "stddev": 0.0
+        },
+        {
+          "name": {
+            "name": "handoff_false_alarm",
+            "split": "valid",
+            "sub_split": null,
+            "perturbation": null
+          },
+          "count": 1,
+          "sum": 0,
+          "sum_squared": 0,
+          "min": 0,
+          "max": 0,
+          "mean": 0.0,
+          "variance": 0.0,
+          "stddev": 0.0
+        },
+        {
+          "name": {
+            "name": "handoff_recovered",
+            "split": "valid",
+            "sub_split": null,
+            "perturbation": null
+          },
+          "count": 1,
+          "sum": 0,
+          "sum_squared": 0,
+          "min": 0,
+          "max": 0,
+          "mean": 0.0,
+          "variance": 0.0,
+          "stddev": 0.0
+        }
+      ]
+    },
+    {
+      "instance_id": "demo-09",
+      "perturbation": null,
+      "train_trial_index": 0,
+      "stats": [
+        {
+          "name": {
+            "name": "handoff_invalid_output",
+            "split": "valid",
+            "sub_split": null,
+            "perturbation": null
+          },
+          "count": 1,
+          "sum": 0,
+          "sum_squared": 0,
+          "min": 0,
+          "max": 0,
+          "mean": 0.0,
+          "variance": 0.0,
+          "stddev": 0.0
+        },
+        {
+          "name": {
+            "name": "handoff_any_stage_error",
+            "split": "valid",
+            "sub_split": null,
+            "perturbation": null
+          },
+          "count": 1,
+          "sum": 0,
+          "sum_squared": 0,
+          "min": 0,
+          "max": 0,
+          "mean": 0.0,
+          "variance": 0.0,
+          "stddev": 0.0
+        },
+        {
+          "name": {
+            "name": "handoff_final_error",
+            "split": "valid",
+            "sub_split": null,
+            "perturbation": null
+          },
+          "count": 1,
+          "sum": 0,
+          "sum_squared": 0,
+          "min": 0,
+          "max": 0,
+          "mean": 0.0,
+          "variance": 0.0,
+          "stddev": 0.0
+        },
+        {
+          "name": {
+            "name": "handoff_early_error",
+            "split": "valid",
+            "sub_split": null,
+            "perturbation": null
+          },
+          "count": 1,
+          "sum": 0,
+          "sum_squared": 0,
+          "min": 0,
+          "max": 0,
+          "mean": 0.0,
+          "variance": 0.0,
+          "stddev": 0.0
+        },
+        {
+          "name": {
+            "name": "handoff_early_catch",
+            "split": "valid",
+            "sub_split": null,
+            "perturbation": null
+          },
+          "count": 1,
+          "sum": 0,
+          "sum_squared": 0,
+          "min": 0,
+          "max": 0,
+          "mean": 0.0,
+          "variance": 0.0,
+          "stddev": 0.0
+        },
+        {
+          "name": {
+            "name": "handoff_false_alarm",
+            "split": "valid",
+            "sub_split": null,
+            "perturbation": null
+          },
+          "count": 1,
+          "sum": 0,
+          "sum_squared": 0,
+          "min": 0,
+          "max": 0,
+          "mean": 0.0,
+          "variance": 0.0,
+          "stddev": 0.0
+        },
+        {
+          "name": {
+            "name": "handoff_recovered",
+            "split": "valid",
+            "sub_split": null,
+            "perturbation": null
+          },
+          "count": 1,
+          "sum": 0,
+          "sum_squared": 0,
+          "min": 0,
+          "max": 0,
+          "mean": 0.0,
+          "variance": 0.0,
+          "stddev": 0.0
+        }
+      ]
+    },
+    {
+      "instance_id": "demo-10",
+      "perturbation": null,
+      "train_trial_index": 0,
+      "stats": [
+        {
+          "name": {
+            "name": "handoff_invalid_output",
+            "split": "valid",
+            "sub_split": null,
+            "perturbation": null
+          },
+          "count": 1,
+          "sum": 0,
+          "sum_squared": 0,
+          "min": 0,
+          "max": 0,
+          "mean": 0.0,
+          "variance": 0.0,
+          "stddev": 0.0
+        },
+        {
+          "name": {
+            "name": "handoff_any_stage_error",
+            "split": "valid",
+            "sub_split": null,
+            "perturbation": null
+          },
+          "count": 1,
+          "sum": 1,
+          "sum_squared": 1,
+          "min": 1,
+          "max": 1,
+          "mean": 1.0,
+          "variance": 0.0,
+          "stddev": 0.0
+        },
+        {
+          "name": {
+            "name": "handoff_final_error",
+            "split": "valid",
+            "sub_split": null,
+            "perturbation": null
+          },
+          "count": 1,
+          "sum": 0,
+          "sum_squared": 0,
+          "min": 0,
+          "max": 0,
+          "mean": 0.0,
+          "variance": 0.0,
+          "stddev": 0.0
+        },
+        {
+          "name": {
+            "name": "handoff_early_error",
+            "split": "valid",
+            "sub_split": null,
+            "perturbation": null
+          },
+          "count": 1,
+          "sum": 1,
+          "sum_squared": 1,
+          "min": 1,
+          "max": 1,
+          "mean": 1.0,
+          "variance": 0.0,
+          "stddev": 0.0
+        },
+        {
+          "name": {
+            "name": "handoff_early_catch",
+            "split": "valid",
+            "sub_split": null,
+            "perturbation": null
+          },
+          "count": 1,
+          "sum": 1,
+          "sum_squared": 1,
+          "min": 1,
+          "max": 1,
+          "mean": 1.0,
+          "variance": 0.0,
+          "stddev": 0.0
+        },
+        {
+          "name": {
+            "name": "handoff_false_alarm",
+            "split": "valid",
+            "sub_split": null,
+            "perturbation": null
+          },
+          "count": 1,
+          "sum": 0,
+          "sum_squared": 0,
+          "min": 0,
+          "max": 0,
+          "mean": 0.0,
+          "variance": 0.0,
+          "stddev": 0.0
+        },
+        {
+          "name": {
+            "name": "handoff_recovered",
+            "split": "valid",
+            "sub_split": null,
+            "perturbation": null
+          },
+          "count": 1,
+          "sum": 1,
+          "sum_squared": 1,
+          "min": 1,
+          "max": 1,
+          "mean": 1.0,
+          "variance": 0.0,
+          "stddev": 0.0
+        }
+      ]
+    },
+    {
+      "instance_id": "demo-11",
+      "perturbation": null,
+      "train_trial_index": 0,
+      "stats": [
+        {
+          "name": {
+            "name": "handoff_invalid_output",
+            "split": "valid",
+            "sub_split": null,
+            "perturbation": null
+          },
+          "count": 1,
+          "sum": 0,
+          "sum_squared": 0,
+          "min": 0,
+          "max": 0,
+          "mean": 0.0,
+          "variance": 0.0,
+          "stddev": 0.0
+        },
+        {
+          "name": {
+            "name": "handoff_any_stage_error",
+            "split": "valid",
+            "sub_split": null,
+            "perturbation": null
+          },
+          "count": 1,
+          "sum": 1,
+          "sum_squared": 1,
+          "min": 1,
+          "max": 1,
+          "mean": 1.0,
+          "variance": 0.0,
+          "stddev": 0.0
+        },
+        {
+          "name": {
+            "name": "handoff_final_error",
+            "split": "valid",
+            "sub_split": null,
+            "perturbation": null
+          },
+          "count": 1,
+          "sum": 0,
+          "sum_squared": 0,
+          "min": 0,
+          "max": 0,
+          "mean": 0.0,
+          "variance": 0.0,
+          "stddev": 0.0
+        },
+        {
+          "name": {
+            "name": "handoff_early_error",
+            "split": "valid",
+            "sub_split": null,
+            "perturbation": null
+          },
+          "count": 1,
+          "sum": 1,
+          "sum_squared": 1,
+          "min": 1,
+          "max": 1,
+          "mean": 1.0,
+          "variance": 0.0,
+          "stddev": 0.0
+        },
+        {
+          "name": {
+            "name": "handoff_early_catch",
+            "split": "valid",
+            "sub_split": null,
+            "perturbation": null
+          },
+          "count": 1,
+          "sum": 1,
+          "sum_squared": 1,
+          "min": 1,
+          "max": 1,
+          "mean": 1.0,
+          "variance": 0.0,
+          "stddev": 0.0
+        },
+        {
+          "name": {
+            "name": "handoff_false_alarm",
+            "split": "valid",
+            "sub_split": null,
+            "perturbation": null
+          },
+          "count": 1,
+          "sum": 0,
+          "sum_squared": 0,
+          "min": 0,
+          "max": 0,
+          "mean": 0.0,
+          "variance": 0.0,
+          "stddev": 0.0
+        },
+        {
+          "name": {
+            "name": "handoff_recovered",
+            "split": "valid",
+            "sub_split": null,
+            "perturbation": null
+          },
+          "count": 1,
+          "sum": 1,
+          "sum_squared": 1,
+          "min": 1,
+          "max": 1,
+          "mean": 1.0,
+          "variance": 0.0,
+          "stddev": 0.0
+        }
+      ]
+    },
+    {
+      "instance_id": "demo-12",
+      "perturbation": null,
+      "train_trial_index": 0,
+      "stats": [
+        {
+          "name": {
+            "name": "handoff_invalid_output",
+            "split": "valid",
+            "sub_split": null,
+            "perturbation": null
+          },
+          "count": 1,
+          "sum": 0,
+          "sum_squared": 0,
+          "min": 0,
+          "max": 0,
+          "mean": 0.0,
+          "variance": 0.0,
+          "stddev": 0.0
+        },
+        {
+          "name": {
+            "name": "handoff_any_stage_error",
+            "split": "valid",
+            "sub_split": null,
+            "perturbation": null
+          },
+          "count": 1,
+          "sum": 1,
+          "sum_squared": 1,
+          "min": 1,
+          "max": 1,
+          "mean": 1.0,
+          "variance": 0.0,
+          "stddev": 0.0
+        },
+        {
+          "name": {
+            "name": "handoff_final_error",
+            "split": "valid",
+            "sub_split": null,
+            "perturbation": null
+          },
+          "count": 1,
+          "sum": 0,
+          "sum_squared": 0,
+          "min": 0,
+          "max": 0,
+          "mean": 0.0,
+          "variance": 0.0,
+          "stddev": 0.0
+        },
+        {
+          "name": {
+            "name": "handoff_early_error",
+            "split": "valid",
+            "sub_split": null,
+            "perturbation": null
+          },
+          "count": 1,
+          "sum": 1,
+          "sum_squared": 1,
+          "min": 1,
+          "max": 1,
+          "mean": 1.0,
+          "variance": 0.0,
+          "stddev": 0.0
+        },
+        {
+          "name": {
+            "name": "handoff_early_catch",
+            "split": "valid",
+            "sub_split": null,
+            "perturbation": null
+          },
+          "count": 1,
+          "sum": 1,
+          "sum_squared": 1,
+          "min": 1,
+          "max": 1,
+          "mean": 1.0,
+          "variance": 0.0,
+          "stddev": 0.0
+        },
+        {
+          "name": {
+            "name": "handoff_false_alarm",
+            "split": "valid",
+            "sub_split": null,
+            "perturbation": null
+          },
+          "count": 1,
+          "sum": 0,
+          "sum_squared": 0,
+          "min": 0,
+          "max": 0,
+          "mean": 0.0,
+          "variance": 0.0,
+          "stddev": 0.0
+        },
+        {
+          "name": {
+            "name": "handoff_recovered",
+            "split": "valid",
+            "sub_split": null,
+            "perturbation": null
+          },
+          "count": 1,
+          "sum": 1,
+          "sum_squared": 1,
+          "min": 1,
+          "max": 1,
+          "mean": 1.0,
+          "variance": 0.0,
+          "stddev": 0.0
+        }
+      ]
+    },
+    {
+      "instance_id": "demo-13",
+      "perturbation": null,
+      "train_trial_index": 0,
+      "stats": [
+        {
+          "name": {
+            "name": "handoff_invalid_output",
+            "split": "valid",
+            "sub_split": null,
+            "perturbation": null
+          },
+          "count": 1,
+          "sum": 0,
+          "sum_squared": 0,
+          "min": 0,
+          "max": 0,
+          "mean": 0.0,
+          "variance": 0.0,
+          "stddev": 0.0
+        },
+        {
+          "name": {
+            "name": "handoff_any_stage_error",
+            "split": "valid",
+            "sub_split": null,
+            "perturbation": null
+          },
+          "count": 1,
+          "sum": 1,
+          "sum_squared": 1,
+          "min": 1,
+          "max": 1,
+          "mean": 1.0,
+          "variance": 0.0,
+          "stddev": 0.0
+        },
+        {
+          "name": {
+            "name": "handoff_final_error",
+            "split": "valid",
+            "sub_split": null,
+            "perturbation": null
+          },
+          "count": 1,
+          "sum": 0,
+          "sum_squared": 0,
+          "min": 0,
+          "max": 0,
+          "mean": 0.0,
+          "variance": 0.0,
+          "stddev": 0.0
+        },
+        {
+          "name": {
+            "name": "handoff_early_error",
+            "split": "valid",
+            "sub_split": null,
+            "perturbation": null
+          },
+          "count": 1,
+          "sum": 1,
+          "sum_squared": 1,
+          "min": 1,
+          "max": 1,
+          "mean": 1.0,
+          "variance": 0.0,
+          "stddev": 0.0
+        },
+        {
+          "name": {
+            "name": "handoff_early_catch",
+            "split": "valid",
+            "sub_split": null,
+            "perturbation": null
+          },
+          "count": 1,
+          "sum": 1,
+          "sum_squared": 1,
+          "min": 1,
+          "max": 1,
+          "mean": 1.0,
+          "variance": 0.0,
+          "stddev": 0.0
+        },
+        {
+          "name": {
+            "name": "handoff_false_alarm",
+            "split": "valid",
+            "sub_split": null,
+            "perturbation": null
+          },
+          "count": 1,
+          "sum": 0,
+          "sum_squared": 0,
+          "min": 0,
+          "max": 0,
+          "mean": 0.0,
+          "variance": 0.0,
+          "stddev": 0.0
+        },
+        {
+          "name": {
+            "name": "handoff_recovered",
+            "split": "valid",
+            "sub_split": null,
+            "perturbation": null
+          },
+          "count": 1,
+          "sum": 1,
+          "sum_squared": 1,
+          "min": 1,
+          "max": 1,
+          "mean": 1.0,
+          "variance": 0.0,
+          "stddev": 0.0
+        }
+      ]
+    },
+    {
+      "instance_id": "demo-14",
+      "perturbation": null,
+      "train_trial_index": 0,
+      "stats": [
+        {
+          "name": {
+            "name": "handoff_invalid_output",
+            "split": "valid",
+            "sub_split": null,
+            "perturbation": null
+          },
+          "count": 1,
+          "sum": 0,
+          "sum_squared": 0,
+          "min": 0,
+          "max": 0,
+          "mean": 0.0,
+          "variance": 0.0,
+          "stddev": 0.0
+        },
+        {
+          "name": {
+            "name": "handoff_any_stage_error",
+            "split": "valid",
+            "sub_split": null,
+            "perturbation": null
+          },
+          "count": 1,
+          "sum": 1,
+          "sum_squared": 1,
+          "min": 1,
+          "max": 1,
+          "mean": 1.0,
+          "variance": 0.0,
+          "stddev": 0.0
+        },
+        {
+          "name": {
+            "name": "handoff_final_error",
+            "split": "valid",
+            "sub_split": null,
+            "perturbation": null
+          },
+          "count": 1,
+          "sum": 0,
+          "sum_squared": 0,
+          "min": 0,
+          "max": 0,
+          "mean": 0.0,
+          "variance": 0.0,
+          "stddev": 0.0
+        },
+        {
+          "name": {
+            "name": "handoff_early_error",
+            "split": "valid",
+            "sub_split": null,
+            "perturbation": null
+          },
+          "count": 1,
+          "sum": 1,
+          "sum_squared": 1,
+          "min": 1,
+          "max": 1,
+          "mean": 1.0,
+          "variance": 0.0,
+          "stddev": 0.0
+        },
+        {
+          "name": {
+            "name": "handoff_early_catch",
+            "split": "valid",
+            "sub_split": null,
+            "perturbation": null
+          },
+          "count": 1,
+          "sum": 1,
+          "sum_squared": 1,
+          "min": 1,
+          "max": 1,
+          "mean": 1.0,
+          "variance": 0.0,
+          "stddev": 0.0
+        },
+        {
+          "name": {
+            "name": "handoff_false_alarm",
+            "split": "valid",
+            "sub_split": null,
+            "perturbation": null
+          },
+          "count": 1,
+          "sum": 0,
+          "sum_squared": 0,
+          "min": 0,
+          "max": 0,
+          "mean": 0.0,
+          "variance": 0.0,
+          "stddev": 0.0
+        },
+        {
+          "name": {
+            "name": "handoff_recovered",
+            "split": "valid",
+            "sub_split": null,
+            "perturbation": null
+          },
+          "count": 1,
+          "sum": 1,
+          "sum_squared": 1,
+          "min": 1,
+          "max": 1,
+          "mean": 1.0,
+          "variance": 0.0,
+          "stddev": 0.0
+        }
+      ]
+    },
+    {
+      "instance_id": "demo-15",
+      "perturbation": null,
+      "train_trial_index": 0,
+      "stats": [
+        {
+          "name": {
+            "name": "handoff_invalid_output",
+            "split": "valid",
+            "sub_split": null,
+            "perturbation": null
+          },
+          "count": 1,
+          "sum": 0,
+          "sum_squared": 0,
+          "min": 0,
+          "max": 0,
+          "mean": 0.0,
+          "variance": 0.0,
+          "stddev": 0.0
+        },
+        {
+          "name": {
+            "name": "handoff_any_stage_error",
+            "split": "valid",
+            "sub_split": null,
+            "perturbation": null
+          },
+          "count": 1,
+          "sum": 1,
+          "sum_squared": 1,
+          "min": 1,
+          "max": 1,
+          "mean": 1.0,
+          "variance": 0.0,
+          "stddev": 0.0
+        },
+        {
+          "name": {
+            "name": "handoff_final_error",
+            "split": "valid",
+            "sub_split": null,
+            "perturbation": null
+          },
+          "count": 1,
+          "sum": 1,
+          "sum_squared": 1,
+          "min": 1,
+          "max": 1,
+          "mean": 1.0,
+          "variance": 0.0,
+          "stddev": 0.0
+        },
+        {
+          "name": {
+            "name": "handoff_early_error",
+            "split": "valid",
+            "sub_split": null,
+            "perturbation": null
+          },
+          "count": 1,
+          "sum": 1,
+          "sum_squared": 1,
+          "min": 1,
+          "max": 1,
+          "mean": 1.0,
+          "variance": 0.0,
+          "stddev": 0.0
+        },
+        {
+          "name": {
+            "name": "handoff_early_catch",
+            "split": "valid",
+            "sub_split": null,
+            "perturbation": null
+          },
+          "count": 1,
+          "sum": 1,
+          "sum_squared": 1,
+          "min": 1,
+          "max": 1,
+          "mean": 1.0,
+          "variance": 0.0,
+          "stddev": 0.0
+        },
+        {
+          "name": {
+            "name": "handoff_false_alarm",
+            "split": "valid",
+            "sub_split": null,
+            "perturbation": null
+          },
+          "count": 1,
+          "sum": 0,
+          "sum_squared": 0,
+          "min": 0,
+          "max": 0,
+          "mean": 0.0,
+          "variance": 0.0,
+          "stddev": 0.0
+        },
+        {
+          "name": {
+            "name": "handoff_recovered",
+            "split": "valid",
+            "sub_split": null,
+            "perturbation": null
+          },
+          "count": 1,
+          "sum": 0,
+          "sum_squared": 0,
+          "min": 0,
+          "max": 0,
+          "mean": 0.0,
+          "variance": 0.0,
+          "stddev": 0.0
+        }
+      ]
+    },
+    {
+      "instance_id": "demo-16",
+      "perturbation": null,
+      "train_trial_index": 0,
+      "stats": [
+        {
+          "name": {
+            "name": "handoff_invalid_output",
+            "split": "valid",
+            "sub_split": null,
+            "perturbation": null
+          },
+          "count": 1,
+          "sum": 0,
+          "sum_squared": 0,
+          "min": 0,
+          "max": 0,
+          "mean": 0.0,
+          "variance": 0.0,
+          "stddev": 0.0
+        },
+        {
+          "name": {
+            "name": "handoff_any_stage_error",
+            "split": "valid",
+            "sub_split": null,
+            "perturbation": null
+          },
+          "count": 1,
+          "sum": 1,
+          "sum_squared": 1,
+          "min": 1,
+          "max": 1,
+          "mean": 1.0,
+          "variance": 0.0,
+          "stddev": 0.0
+        },
+        {
+          "name": {
+            "name": "handoff_final_error",
+            "split": "valid",
+            "sub_split": null,
+            "perturbation": null
+          },
+          "count": 1,
+          "sum": 1,
+          "sum_squared": 1,
+          "min": 1,
+          "max": 1,
+          "mean": 1.0,
+          "variance": 0.0,
+          "stddev": 0.0
+        },
+        {
+          "name": {
+            "name": "handoff_early_error",
+            "split": "valid",
+            "sub_split": null,
+            "perturbation": null
+          },
+          "count": 1,
+          "sum": 1,
+          "sum_squared": 1,
+          "min": 1,
+          "max": 1,
+          "mean": 1.0,
+          "variance": 0.0,
+          "stddev": 0.0
+        },
+        {
+          "name": {
+            "name": "handoff_early_catch",
+            "split": "valid",
+            "sub_split": null,
+            "perturbation": null
+          },
+          "count": 1,
+          "sum": 1,
+          "sum_squared": 1,
+          "min": 1,
+          "max": 1,
+          "mean": 1.0,
+          "variance": 0.0,
+          "stddev": 0.0
+        },
+        {
+          "name": {
+            "name": "handoff_false_alarm",
+            "split": "valid",
+            "sub_split": null,
+            "perturbation": null
+          },
+          "count": 1,
+          "sum": 0,
+          "sum_squared": 0,
+          "min": 0,
+          "max": 0,
+          "mean": 0.0,
+          "variance": 0.0,
+          "stddev": 0.0
+        },
+        {
+          "name": {
+            "name": "handoff_recovered",
+            "split": "valid",
+            "sub_split": null,
+            "perturbation": null
+          },
+          "count": 1,
+          "sum": 0,
+          "sum_squared": 0,
+          "min": 0,
+          "max": 0,
+          "mean": 0.0,
+          "variance": 0.0,
+          "stddev": 0.0
+        }
+      ]
+    },
+    {
+      "instance_id": "demo-17",
+      "perturbation": null,
+      "train_trial_index": 0,
+      "stats": [
+        {
+          "name": {
+            "name": "handoff_invalid_output",
+            "split": "valid",
+            "sub_split": null,
+            "perturbation": null
+          },
+          "count": 1,
+          "sum": 0,
+          "sum_squared": 0,
+          "min": 0,
+          "max": 0,
+          "mean": 0.0,
+          "variance": 0.0,
+          "stddev": 0.0
+        },
+        {
+          "name": {
+            "name": "handoff_any_stage_error",
+            "split": "valid",
+            "sub_split": null,
+            "perturbation": null
+          },
+          "count": 1,
+          "sum": 1,
+          "sum_squared": 1,
+          "min": 1,
+          "max": 1,
+          "mean": 1.0,
+          "variance": 0.0,
+          "stddev": 0.0
+        },
+        {
+          "name": {
+            "name": "handoff_final_error",
+            "split": "valid",
+            "sub_split": null,
+            "perturbation": null
+          },
+          "count": 1,
+          "sum": 1,
+          "sum_squared": 1,
+          "min": 1,
+          "max": 1,
+          "mean": 1.0,
+          "variance": 0.0,
+          "stddev": 0.0
+        },
+        {
+          "name": {
+            "name": "handoff_early_error",
+            "split": "valid",
+            "sub_split": null,
+            "perturbation": null
+          },
+          "count": 1,
+          "sum": 1,
+          "sum_squared": 1,
+          "min": 1,
+          "max": 1,
+          "mean": 1.0,
+          "variance": 0.0,
+          "stddev": 0.0
+        },
+        {
+          "name": {
+            "name": "handoff_early_catch",
+            "split": "valid",
+            "sub_split": null,
+            "perturbation": null
+          },
+          "count": 1,
+          "sum": 1,
+          "sum_squared": 1,
+          "min": 1,
+          "max": 1,
+          "mean": 1.0,
+          "variance": 0.0,
+          "stddev": 0.0
+        },
+        {
+          "name": {
+            "name": "handoff_false_alarm",
+            "split": "valid",
+            "sub_split": null,
+            "perturbation": null
+          },
+          "count": 1,
+          "sum": 0,
+          "sum_squared": 0,
+          "min": 0,
+          "max": 0,
+          "mean": 0.0,
+          "variance": 0.0,
+          "stddev": 0.0
+        },
+        {
+          "name": {
+            "name": "handoff_recovered",
+            "split": "valid",
+            "sub_split": null,
+            "perturbation": null
+          },
+          "count": 1,
+          "sum": 0,
+          "sum_squared": 0,
+          "min": 0,
+          "max": 0,
+          "mean": 0.0,
+          "variance": 0.0,
+          "stddev": 0.0
+        }
+      ]
+    },
+    {
+      "instance_id": "demo-18",
+      "perturbation": null,
+      "train_trial_index": 0,
+      "stats": [
+        {
+          "name": {
+            "name": "handoff_invalid_output",
+            "split": "valid",
+            "sub_split": null,
+            "perturbation": null
+          },
+          "count": 1,
+          "sum": 0,
+          "sum_squared": 0,
+          "min": 0,
+          "max": 0,
+          "mean": 0.0,
+          "variance": 0.0,
+          "stddev": 0.0
+        },
+        {
+          "name": {
+            "name": "handoff_any_stage_error",
+            "split": "valid",
+            "sub_split": null,
+            "perturbation": null
+          },
+          "count": 1,
+          "sum": 1,
+          "sum_squared": 1,
+          "min": 1,
+          "max": 1,
+          "mean": 1.0,
+          "variance": 0.0,
+          "stddev": 0.0
+        },
+        {
+          "name": {
+            "name": "handoff_final_error",
+            "split": "valid",
+            "sub_split": null,
+            "perturbation": null
+          },
+          "count": 1,
+          "sum": 1,
+          "sum_squared": 1,
+          "min": 1,
+          "max": 1,
+          "mean": 1.0,
+          "variance": 0.0,
+          "stddev": 0.0
+        },
+        {
+          "name": {
+            "name": "handoff_early_error",
+            "split": "valid",
+            "sub_split": null,
+            "perturbation": null
+          },
+          "count": 1,
+          "sum": 1,
+          "sum_squared": 1,
+          "min": 1,
+          "max": 1,
+          "mean": 1.0,
+          "variance": 0.0,
+          "stddev": 0.0
+        },
+        {
+          "name": {
+            "name": "handoff_early_catch",
+            "split": "valid",
+            "sub_split": null,
+            "perturbation": null
+          },
+          "count": 1,
+          "sum": 1,
+          "sum_squared": 1,
+          "min": 1,
+          "max": 1,
+          "mean": 1.0,
+          "variance": 0.0,
+          "stddev": 0.0
+        },
+        {
+          "name": {
+            "name": "handoff_false_alarm",
+            "split": "valid",
+            "sub_split": null,
+            "perturbation": null
+          },
+          "count": 1,
+          "sum": 0,
+          "sum_squared": 0,
+          "min": 0,
+          "max": 0,
+          "mean": 0.0,
+          "variance": 0.0,
+          "stddev": 0.0
+        },
+        {
+          "name": {
+            "name": "handoff_recovered",
+            "split": "valid",
+            "sub_split": null,
+            "perturbation": null
+          },
+          "count": 1,
+          "sum": 0,
+          "sum_squared": 0,
+          "min": 0,
+          "max": 0,
+          "mean": 0.0,
+          "variance": 0.0,
+          "stddev": 0.0
+        }
+      ]
+    },
+    {
+      "instance_id": "demo-19",
+      "perturbation": null,
+      "train_trial_index": 0,
+      "stats": [
+        {
+          "name": {
+            "name": "handoff_invalid_output",
+            "split": "valid",
+            "sub_split": null,
+            "perturbation": null
+          },
+          "count": 1,
+          "sum": 0,
+          "sum_squared": 0,
+          "min": 0,
+          "max": 0,
+          "mean": 0.0,
+          "variance": 0.0,
+          "stddev": 0.0
+        },
+        {
+          "name": {
+            "name": "handoff_any_stage_error",
+            "split": "valid",
+            "sub_split": null,
+            "perturbation": null
+          },
+          "count": 1,
+          "sum": 1,
+          "sum_squared": 1,
+          "min": 1,
+          "max": 1,
+          "mean": 1.0,
+          "variance": 0.0,
+          "stddev": 0.0
+        },
+        {
+          "name": {
+            "name": "handoff_final_error",
+            "split": "valid",
+            "sub_split": null,
+            "perturbation": null
+          },
+          "count": 1,
+          "sum": 1,
+          "sum_squared": 1,
+          "min": 1,
+          "max": 1,
+          "mean": 1.0,
+          "variance": 0.0,
+          "stddev": 0.0
+        },
+        {
+          "name": {
+            "name": "handoff_early_error",
+            "split": "valid",
+            "sub_split": null,
+            "perturbation": null
+          },
+          "count": 1,
+          "sum": 1,
+          "sum_squared": 1,
+          "min": 1,
+          "max": 1,
+          "mean": 1.0,
+          "variance": 0.0,
+          "stddev": 0.0
+        },
+        {
+          "name": {
+            "name": "handoff_early_catch",
+            "split": "valid",
+            "sub_split": null,
+            "perturbation": null
+          },
+          "count": 1,
+          "sum": 1,
+          "sum_squared": 1,
+          "min": 1,
+          "max": 1,
+          "mean": 1.0,
+          "variance": 0.0,
+          "stddev": 0.0
+        },
+        {
+          "name": {
+            "name": "handoff_false_alarm",
+            "split": "valid",
+            "sub_split": null,
+            "perturbation": null
+          },
+          "count": 1,
+          "sum": 0,
+          "sum_squared": 0,
+          "min": 0,
+          "max": 0,
+          "mean": 0.0,
+          "variance": 0.0,
+          "stddev": 0.0
+        },
+        {
+          "name": {
+            "name": "handoff_recovered",
+            "split": "valid",
+            "sub_split": null,
+            "perturbation": null
+          },
+          "count": 1,
+          "sum": 0,
+          "sum_squared": 0,
+          "min": 0,
+          "max": 0,
+          "mean": 0.0,
+          "variance": 0.0,
+          "stddev": 0.0
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "medhelm_plugin.py": "37992e130728c8786c0a15962f153f7c72aa40850d9640dd4e4cd88e67c0631d",
+  "INTEGRATION_RECEIPT.json": "d712a8a6c9ae6adeb0af652818be7e6cf87e663bd3692166f6d1fb1c01063b07",
+  "pyproject.toml": "71bf18629b92cedcd9a779cb634c88f6ee2038a866a0d876aa9b4e3eec0ff526",
+  "results.json": "59b8785ba0b2618800499979ae975ff1e58e76306689d269ef1ae616209f6dbd",
+  "README.md": "6d24a7ad621830148606cc552f3d6cfea8ede842dc29ec340fc6b6be1ed764ba",
+  "INTEGRATION_README.md": "8607ccdfa1dfa758bdbfd7685127bed742257cc19638b0d9d25b04fa68dc4241",
+  "helm_handoff_run_specs.py": "e526893e7ab1109832e029cbb2e9151b0666909660d47727dd796c21bf07d601",
+  "integration_fixture_check.py": "c4c7c2973dcbfd18e311756d70182d44d501432321e22f8833fb340df3856ef3",
+  "VERIFICATION.json": "1c007db409706c9a7cf3540d668179aa117dc535827ae12b0d13e3a99e248500",
+  "fixtures.json": "b1f26812bb1733bf803b9f8a16afcfd2b4ee224d1d6a7678c1ae9a6499b23a2d",
+  "INTEGRATION_FIXTURE_RECEIPT.json": "9463d8d5c2d3f32883131919655c5418bdd473c792755955c61b77a2c6289e95",
+  "demo.py": "9a2c05a80807ac2209be9435ee40e32ae11c54267bcafc09ddea1f59e4022fdb",
+  "test_demo.py": "4f75d1302e52cfbe5e84b0aaf990a476fd5408a639d936a516a4822ab6da1962",
+  "integration_requirements.lock.txt": "92f7ae98bd60765f55533732d115b841c36c91082285f17f81466a250b1892e1",
+  "integration_output/runs/handoff_echo_smoke/synthetic_medication_handoff_development:model=simple_model1,model_deployment=simple_model1/scenario_state.json": "bc85675b2646afe2b1d46c0dc977939c472a75494ef7fd2b0a9a17a2b98c0b10",
+  "integration_output/runs/handoff_echo_smoke/synthetic_medication_handoff_development:model=simple_model1,model_deployment=simple_model1/per_instance_stats.json": "0e787a5c23874e9c8ebfd5988eb6927240c42b9875bb35e6217c5cefa07899fc",
+  "integration_output/runs/handoff_echo_smoke/synthetic_medication_handoff_development:model=simple_model1,model_deployment=simple_model1/scenario.json": "b82c5336c189b85d0970b14c8943f7f7cfb07f8e4ae382bbcac91eeca308abe6",
+  "integration_output/runs/handoff_echo_smoke/synthetic_medication_handoff_development:model=simple_model1,model_deployment=simple_model1/stats.json": "deeb1b7a016bd3103a5b7972bf2576881249382285fee57c9055a1c01a1f7f8e",
+  "integration_output/runs/handoff_echo_smoke/synthetic_medication_handoff_development:model=simple_model1,model_deployment=simple_model1/run_spec.json": "0309d4d349c3a2b697ba05caa0f72012262d3c1e02889a217daeed5877af26d8"
+}

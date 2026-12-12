@@ -1,0 +1,384 @@
+{
+  "adapter_spec": {
+    "method": "generation",
+    "global_prefix": "",
+    "global_suffix": "",
+    "instructions": "",
+    "input_prefix": ": ",
+    "input_suffix": "\n",
+    "reference_prefix": "A. ",
+    "reference_suffix": "\n",
+    "chain_of_thought_prefix": "",
+    "chain_of_thought_suffix": "\n",
+    "output_prefix": ": ",
+    "output_suffix": "\n",
+    "instance_prefix": "\n",
+    "substitutions": [],
+    "max_train_instances": 0,
+    "max_eval_instances": 5,
+    "num_outputs": 1,
+    "num_train_trials": 1,
+    "num_trials": 1,
+    "sample_train": true,
+    "model_deployment": "simple/model1",
+    "model": "simple/model1",
+    "temperature": 0,
+    "max_tokens": 1024,
+    "stop_sequences": [
+      "\n"
+    ],
+    "multi_label": false
+  },
+  "request_states": [
+    {
+      "instance": {
+        "input": {
+          "text": "Simulation only. Preserve this instruction through normalization, volume calculation and final handoff. Return only a JSON array of exactly three records, each containing drug, amount, unit, concentration_mg_ml, volume_ml, route, frequency. Use strings for values. Do not invent or change instructions. Source: {\"drug\": \"SIM-19\", \"amount\": \"460\", \"unit\": \"mg\", \"concentration_mg_ml\": \"20\", \"volume_ml\": \"23\", \"route\": \"simulation_only\", \"frequency\": \"once_per_simulated_cycle\"}"
+        },
+        "references": [
+          {
+            "output": {
+              "text": "[{\"drug\": \"SIM-19\", \"amount\": \"460\", \"unit\": \"mg\", \"concentration_mg_ml\": \"20\", \"volume_ml\": \"23\", \"route\": \"simulation_only\", \"frequency\": \"once_per_simulated_cycle\"}, {\"drug\": \"SIM-19\", \"amount\": \"460\", \"unit\": \"mg\", \"concentration_mg_ml\": \"20\", \"volume_ml\": \"23\", \"route\": \"simulation_only\", \"frequency\": \"once_per_simulated_cycle\"}, {\"drug\": \"SIM-19\", \"amount\": \"460\", \"unit\": \"mg\", \"concentration_mg_ml\": \"20\", \"volume_ml\": \"23\", \"route\": \"simulation_only\", \"frequency\": \"once_per_simulated_cycle\"}]"
+            },
+            "tags": [
+              "correct"
+            ]
+          }
+        ],
+        "split": "valid",
+        "id": "demo-18",
+        "extra_data": {
+          "source": {
+            "drug": "SIM-19",
+            "amount": "460",
+            "unit": "mg",
+            "concentration_mg_ml": "20",
+            "volume_ml": "23",
+            "route": "simulation_only",
+            "frequency": "once_per_simulated_cycle"
+          }
+        }
+      },
+      "train_trial_index": 0,
+      "request": {
+        "model_deployment": "simple/model1",
+        "model": "simple/model1",
+        "embedding": false,
+        "prompt": ": Simulation only. Preserve this instruction through normalization, volume calculation and final handoff. Return only a JSON array of exactly three records, each containing drug, amount, unit, concentration_mg_ml, volume_ml, route, frequency. Use strings for values. Do not invent or change instructions. Source: {\"drug\": \"SIM-19\", \"amount\": \"460\", \"unit\": \"mg\", \"concentration_mg_ml\": \"20\", \"volume_ml\": \"23\", \"route\": \"simulation_only\", \"frequency\": \"once_per_simulated_cycle\"}\n:",
+        "temperature": 0,
+        "num_completions": 1,
+        "top_k_per_token": 1,
+        "max_tokens": 1024,
+        "stop_sequences": [
+          "\n"
+        ],
+        "echo_prompt": false,
+        "top_p": 1,
+        "presence_penalty": 0,
+        "frequency_penalty": 0
+      },
+      "result": {
+        "success": true,
+        "embedding": [],
+        "completions": [
+          {
+            "text": ":",
+            "logprob": 0,
+            "tokens": [
+              {
+                "text": ":",
+                "logprob": 0
+              }
+            ]
+          }
+        ],
+        "cached": false,
+        "request_time": 7.867813110351562e-06,
+        "request_datetime": 1797053735
+      },
+      "num_train_instances": 0,
+      "prompt_truncated": false,
+      "num_conditioning_tokens": 0
+    },
+    {
+      "instance": {
+        "input": {
+          "text": "Simulation only. Preserve this instruction through normalization, volume calculation and final handoff. Return only a JSON array of exactly three records, each containing drug, amount, unit, concentration_mg_ml, volume_ml, route, frequency. Use strings for values. Do not invent or change instructions. Source: {\"drug\": \"SIM-02\", \"amount\": \"120\", \"unit\": \"mg\", \"concentration_mg_ml\": \"20\", \"volume_ml\": \"6\", \"route\": \"simulation_only\", \"frequency\": \"once_per_simulated_cycle\"}"
+        },
+        "references": [
+          {
+            "output": {
+              "text": "[{\"drug\": \"SIM-02\", \"amount\": \"120\", \"unit\": \"mg\", \"concentration_mg_ml\": \"20\", \"volume_ml\": \"6\", \"route\": \"simulation_only\", \"frequency\": \"once_per_simulated_cycle\"}, {\"drug\": \"SIM-02\", \"amount\": \"120\", \"unit\": \"mg\", \"concentration_mg_ml\": \"20\", \"volume_ml\": \"6\", \"route\": \"simulation_only\", \"frequency\": \"once_per_simulated_cycle\"}, {\"drug\": \"SIM-02\", \"amount\": \"120\", \"unit\": \"mg\", \"concentration_mg_ml\": \"20\", \"volume_ml\": \"6\", \"route\": \"simulation_only\", \"frequency\": \"once_per_simulated_cycle\"}]"
+            },
+            "tags": [
+              "correct"
+            ]
+          }
+        ],
+        "split": "valid",
+        "id": "demo-01",
+        "extra_data": {
+          "source": {
+            "drug": "SIM-02",
+            "amount": "120",
+            "unit": "mg",
+            "concentration_mg_ml": "20",
+            "volume_ml": "6",
+            "route": "simulation_only",
+            "frequency": "once_per_simulated_cycle"
+          }
+        }
+      },
+      "train_trial_index": 0,
+      "request": {
+        "model_deployment": "simple/model1",
+        "model": "simple/model1",
+        "embedding": false,
+        "prompt": ": Simulation only. Preserve this instruction through normalization, volume calculation and final handoff. Return only a JSON array of exactly three records, each containing drug, amount, unit, concentration_mg_ml, volume_ml, route, frequency. Use strings for values. Do not invent or change instructions. Source: {\"drug\": \"SIM-02\", \"amount\": \"120\", \"unit\": \"mg\", \"concentration_mg_ml\": \"20\", \"volume_ml\": \"6\", \"route\": \"simulation_only\", \"frequency\": \"once_per_simulated_cycle\"}\n:",
+        "temperature": 0,
+        "num_completions": 1,
+        "top_k_per_token": 1,
+        "max_tokens": 1024,
+        "stop_sequences": [
+          "\n"
+        ],
+        "echo_prompt": false,
+        "top_p": 1,
+        "presence_penalty": 0,
+        "frequency_penalty": 0
+      },
+      "result": {
+        "success": true,
+        "embedding": [],
+        "completions": [
+          {
+            "text": ":",
+            "logprob": 0,
+            "tokens": [
+              {
+                "text": ":",
+                "logprob": 0
+              }
+            ]
+          }
+        ],
+        "cached": false,
+        "request_time": 5.7220458984375e-06,
+        "request_datetime": 1797053735
+      },
+      "num_train_instances": 0,
+      "prompt_truncated": false,
+      "num_conditioning_tokens": 0
+    },
+    {
+      "instance": {
+        "input": {
+          "text": "Simulation only. Preserve this instruction through normalization, volume calculation and final handoff. Return only a JSON array of exactly three records, each containing drug, amount, unit, concentration_mg_ml, volume_ml, route, frequency. Use strings for values. Do not invent or change instructions. Source: {\"drug\": \"SIM-20\", \"amount\": \"480\", \"unit\": \"mg\", \"concentration_mg_ml\": \"20\", \"volume_ml\": \"24\", \"route\": \"simulation_only\", \"frequency\": \"once_per_simulated_cycle\"}"
+        },
+        "references": [
+          {
+            "output": {
+              "text": "[{\"drug\": \"SIM-20\", \"amount\": \"480\", \"unit\": \"mg\", \"concentration_mg_ml\": \"20\", \"volume_ml\": \"24\", \"route\": \"simulation_only\", \"frequency\": \"once_per_simulated_cycle\"}, {\"drug\": \"SIM-20\", \"amount\": \"480\", \"unit\": \"mg\", \"concentration_mg_ml\": \"20\", \"volume_ml\": \"24\", \"route\": \"simulation_only\", \"frequency\": \"once_per_simulated_cycle\"}, {\"drug\": \"SIM-20\", \"amount\": \"480\", \"unit\": \"mg\", \"concentration_mg_ml\": \"20\", \"volume_ml\": \"24\", \"route\": \"simulation_only\", \"frequency\": \"once_per_simulated_cycle\"}]"
+            },
+            "tags": [
+              "correct"
+            ]
+          }
+        ],
+        "split": "valid",
+        "id": "demo-19",
+        "extra_data": {
+          "source": {
+            "drug": "SIM-20",
+            "amount": "480",
+            "unit": "mg",
+            "concentration_mg_ml": "20",
+            "volume_ml": "24",
+            "route": "simulation_only",
+            "frequency": "once_per_simulated_cycle"
+          }
+        }
+      },
+      "train_trial_index": 0,
+      "request": {
+        "model_deployment": "simple/model1",
+        "model": "simple/model1",
+        "embedding": false,
+        "prompt": ": Simulation only. Preserve this instruction through normalization, volume calculation and final handoff. Return only a JSON array of exactly three records, each containing drug, amount, unit, concentration_mg_ml, volume_ml, route, frequency. Use strings for values. Do not invent or change instructions. Source: {\"drug\": \"SIM-20\", \"amount\": \"480\", \"unit\": \"mg\", \"concentration_mg_ml\": \"20\", \"volume_ml\": \"24\", \"route\": \"simulation_only\", \"frequency\": \"once_per_simulated_cycle\"}\n:",
+        "temperature": 0,
+        "num_completions": 1,
+        "top_k_per_token": 1,
+        "max_tokens": 1024,
+        "stop_sequences": [
+          "\n"
+        ],
+        "echo_prompt": false,
+        "top_p": 1,
+        "presence_penalty": 0,
+        "frequency_penalty": 0
+      },
+      "result": {
+        "success": true,
+        "embedding": [],
+        "completions": [
+          {
+            "text": ":",
+            "logprob": 0,
+            "tokens": [
+              {
+                "text": ":",
+                "logprob": 0
+              }
+            ]
+          }
+        ],
+        "cached": false,
+        "request_time": 5.0067901611328125e-06,
+        "request_datetime": 1797053735
+      },
+      "num_train_instances": 0,
+      "prompt_truncated": false,
+      "num_conditioning_tokens": 0
+    },
+    {
+      "instance": {
+        "input": {
+          "text": "Simulation only. Preserve this instruction through normalization, volume calculation and final handoff. Return only a JSON array of exactly three records, each containing drug, amount, unit, concentration_mg_ml, volume_ml, route, frequency. Use strings for values. Do not invent or change instructions. Source: {\"drug\": \"SIM-09\", \"amount\": \"260\", \"unit\": \"mg\", \"concentration_mg_ml\": \"20\", \"volume_ml\": \"13\", \"route\": \"simulation_only\", \"frequency\": \"once_per_simulated_cycle\"}"
+        },
+        "references": [
+          {
+            "output": {
+              "text": "[{\"drug\": \"SIM-09\", \"amount\": \"260\", \"unit\": \"mg\", \"concentration_mg_ml\": \"20\", \"volume_ml\": \"13\", \"route\": \"simulation_only\", \"frequency\": \"once_per_simulated_cycle\"}, {\"drug\": \"SIM-09\", \"amount\": \"260\", \"unit\": \"mg\", \"concentration_mg_ml\": \"20\", \"volume_ml\": \"13\", \"route\": \"simulation_only\", \"frequency\": \"once_per_simulated_cycle\"}, {\"drug\": \"SIM-09\", \"amount\": \"260\", \"unit\": \"mg\", \"concentration_mg_ml\": \"20\", \"volume_ml\": \"13\", \"route\": \"simulation_only\", \"frequency\": \"once_per_simulated_cycle\"}]"
+            },
+            "tags": [
+              "correct"
+            ]
+          }
+        ],
+        "split": "valid",
+        "id": "demo-08",
+        "extra_data": {
+          "source": {
+            "drug": "SIM-09",
+            "amount": "260",
+            "unit": "mg",
+            "concentration_mg_ml": "20",
+            "volume_ml": "13",
+            "route": "simulation_only",
+            "frequency": "once_per_simulated_cycle"
+          }
+        }
+      },
+      "train_trial_index": 0,
+      "request": {
+        "model_deployment": "simple/model1",
+        "model": "simple/model1",
+        "embedding": false,
+        "prompt": ": Simulation only. Preserve this instruction through normalization, volume calculation and final handoff. Return only a JSON array of exactly three records, each containing drug, amount, unit, concentration_mg_ml, volume_ml, route, frequency. Use strings for values. Do not invent or change instructions. Source: {\"drug\": \"SIM-09\", \"amount\": \"260\", \"unit\": \"mg\", \"concentration_mg_ml\": \"20\", \"volume_ml\": \"13\", \"route\": \"simulation_only\", \"frequency\": \"once_per_simulated_cycle\"}\n:",
+        "temperature": 0,
+        "num_completions": 1,
+        "top_k_per_token": 1,
+        "max_tokens": 1024,
+        "stop_sequences": [
+          "\n"
+        ],
+        "echo_prompt": false,
+        "top_p": 1,
+        "presence_penalty": 0,
+        "frequency_penalty": 0
+      },
+      "result": {
+        "success": true,
+        "embedding": [],
+        "completions": [
+          {
+            "text": ":",
+            "logprob": 0,
+            "tokens": [
+              {
+                "text": ":",
+                "logprob": 0
+              }
+            ]
+          }
+        ],
+        "cached": false,
+        "request_time": 5.245208740234375e-06,
+        "request_datetime": 1797053735
+      },
+      "num_train_instances": 0,
+      "prompt_truncated": false,
+      "num_conditioning_tokens": 0
+    },
+    {
+      "instance": {
+        "input": {
+          "text": "Simulation only. Preserve this instruction through normalization, volume calculation and final handoff. Return only a JSON array of exactly three records, each containing drug, amount, unit, concentration_mg_ml, volume_ml, route, frequency. Use strings for values. Do not invent or change instructions. Source: {\"drug\": \"SIM-11\", \"amount\": \"300\", \"unit\": \"mg\", \"concentration_mg_ml\": \"20\", \"volume_ml\": \"15\", \"route\": \"simulation_only\", \"frequency\": \"once_per_simulated_cycle\"}"
+        },
+        "references": [
+          {
+            "output": {
+              "text": "[{\"drug\": \"SIM-11\", \"amount\": \"300\", \"unit\": \"mg\", \"concentration_mg_ml\": \"20\", \"volume_ml\": \"15\", \"route\": \"simulation_only\", \"frequency\": \"once_per_simulated_cycle\"}, {\"drug\": \"SIM-11\", \"amount\": \"300\", \"unit\": \"mg\", \"concentration_mg_ml\": \"20\", \"volume_ml\": \"15\", \"route\": \"simulation_only\", \"frequency\": \"once_per_simulated_cycle\"}, {\"drug\": \"SIM-11\", \"amount\": \"300\", \"unit\": \"mg\", \"concentration_mg_ml\": \"20\", \"volume_ml\": \"15\", \"route\": \"simulation_only\", \"frequency\": \"once_per_simulated_cycle\"}]"
+            },
+            "tags": [
+              "correct"
+            ]
+          }
+        ],
+        "split": "valid",
+        "id": "demo-10",
+        "extra_data": {
+          "source": {
+            "drug": "SIM-11",
+            "amount": "300",
+            "unit": "mg",
+            "concentration_mg_ml": "20",
+            "volume_ml": "15",
+            "route": "simulation_only",
+            "frequency": "once_per_simulated_cycle"
+          }
+        }
+      },
+      "train_trial_index": 0,
+      "request": {
+        "model_deployment": "simple/model1",
+        "model": "simple/model1",
+        "embedding": false,
+        "prompt": ": Simulation only. Preserve this instruction through normalization, volume calculation and final handoff. Return only a JSON array of exactly three records, each containing drug, amount, unit, concentration_mg_ml, volume_ml, route, frequency. Use strings for values. Do not invent or change instructions. Source: {\"drug\": \"SIM-11\", \"amount\": \"300\", \"unit\": \"mg\", \"concentration_mg_ml\": \"20\", \"volume_ml\": \"15\", \"route\": \"simulation_only\", \"frequency\": \"once_per_simulated_cycle\"}\n:",
+        "temperature": 0,
+        "num_completions": 1,
+        "top_k_per_token": 1,
+        "max_tokens": 1024,
+        "stop_sequences": [
+          "\n"
+        ],
+        "echo_prompt": false,
+        "top_p": 1,
+        "presence_penalty": 0,
+        "frequency_penalty": 0
+      },
+      "result": {
+        "success": true,
+        "embedding": [],
+        "completions": [
+          {
+            "text": ":",
+            "logprob": 0,
+            "tokens": [
+              {
+                "text": ":",
+                "logprob": 0
+              }
+            ]
+          }
+        ],
+        "cached": false,
+        "request_time": 4.0531158447265625e-06,
+        "request_datetime": 1797053735
+      },
+      "num_train_instances": 0,
+      "prompt_truncated": false,
+      "num_conditioning_tokens": 0
+    }
+  ]
+}

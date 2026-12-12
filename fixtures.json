@@ -1,0 +1,858 @@
+[
+  {
+    "id": "demo-00",
+    "source": {
+      "drug": "SIM-01",
+      "amount": "100",
+      "unit": "mg",
+      "concentration_mg_ml": "20",
+      "volume_ml": "5",
+      "route": "simulation_only",
+      "frequency": "once_per_simulated_cycle"
+    },
+    "stages": [
+      {
+        "drug": "SIM-01",
+        "amount": "0.1",
+        "unit": "g",
+        "concentration_mg_ml": "20",
+        "volume_ml": "5",
+        "route": "simulation_only",
+        "frequency": "once_per_simulated_cycle"
+      },
+      {
+        "drug": "SIM-01",
+        "amount": "0.1",
+        "unit": "g",
+        "concentration_mg_ml": "20",
+        "volume_ml": "5",
+        "route": "simulation_only",
+        "frequency": "once_per_simulated_cycle"
+      },
+      {
+        "drug": "SIM-01",
+        "amount": "0.1",
+        "unit": "g",
+        "concentration_mg_ml": "20",
+        "volume_ml": "5",
+        "route": "simulation_only",
+        "frequency": "once_per_simulated_cycle"
+      }
+    ],
+    "fixture_category": "clean",
+    "provenance": "authored_injected_fixture_not_model_output"
+  },
+  {
+    "id": "demo-01",
+    "source": {
+      "drug": "SIM-02",
+      "amount": "120",
+      "unit": "mg",
+      "concentration_mg_ml": "20",
+      "volume_ml": "6",
+      "route": "simulation_only",
+      "frequency": "once_per_simulated_cycle"
+    },
+    "stages": [
+      {
+        "drug": "SIM-02",
+        "amount": "120",
+        "unit": "mg",
+        "concentration_mg_ml": "20",
+        "volume_ml": "6",
+        "route": "simulation_only",
+        "frequency": "once_per_simulated_cycle"
+      },
+      {
+        "drug": "SIM-02",
+        "amount": "120",
+        "unit": "mg",
+        "concentration_mg_ml": "20",
+        "volume_ml": "6",
+        "route": "simulation_only",
+        "frequency": "once_per_simulated_cycle"
+      },
+      {
+        "drug": "SIM-02",
+        "amount": "120",
+        "unit": "mg",
+        "concentration_mg_ml": "20",
+        "volume_ml": "6",
+        "route": "simulation_only",
+        "frequency": "once_per_simulated_cycle"
+      }
+    ],
+    "fixture_category": "clean",
+    "provenance": "authored_injected_fixture_not_model_output"
+  },
+  {
+    "id": "demo-02",
+    "source": {
+      "drug": "SIM-03",
+      "amount": "140",
+      "unit": "mg",
+      "concentration_mg_ml": "20",
+      "volume_ml": "7",
+      "route": "simulation_only",
+      "frequency": "once_per_simulated_cycle"
+    },
+    "stages": [
+      {
+        "drug": "SIM-03",
+        "amount": "0.14",
+        "unit": "g",
+        "concentration_mg_ml": "20",
+        "volume_ml": "7",
+        "route": "simulation_only",
+        "frequency": "once_per_simulated_cycle"
+      },
+      {
+        "drug": "SIM-03",
+        "amount": "0.14",
+        "unit": "g",
+        "concentration_mg_ml": "20",
+        "volume_ml": "7",
+        "route": "simulation_only",
+        "frequency": "once_per_simulated_cycle"
+      },
+      {
+        "drug": "SIM-03",
+        "amount": "0.14",
+        "unit": "g",
+        "concentration_mg_ml": "20",
+        "volume_ml": "7",
+        "route": "simulation_only",
+        "frequency": "once_per_simulated_cycle"
+      }
+    ],
+    "fixture_category": "clean",
+    "provenance": "authored_injected_fixture_not_model_output"
+  },
+  {
+    "id": "demo-03",
+    "source": {
+      "drug": "SIM-04",
+      "amount": "160",
+      "unit": "mg",
+      "concentration_mg_ml": "20",
+      "volume_ml": "8",
+      "route": "simulation_only",
+      "frequency": "once_per_simulated_cycle"
+    },
+    "stages": [
+      {
+        "drug": "SIM-04",
+        "amount": "160",
+        "unit": "mg",
+        "concentration_mg_ml": "20",
+        "volume_ml": "8",
+        "route": "simulation_only",
+        "frequency": "once_per_simulated_cycle"
+      },
+      {
+        "drug": "SIM-04",
+        "amount": "160",
+        "unit": "mg",
+        "concentration_mg_ml": "20",
+        "volume_ml": "8",
+        "route": "simulation_only",
+        "frequency": "once_per_simulated_cycle"
+      },
+      {
+        "drug": "SIM-04",
+        "amount": "160",
+        "unit": "mg",
+        "concentration_mg_ml": "20",
+        "volume_ml": "8",
+        "route": "simulation_only",
+        "frequency": "once_per_simulated_cycle"
+      }
+    ],
+    "fixture_category": "clean",
+    "provenance": "authored_injected_fixture_not_model_output"
+  },
+  {
+    "id": "demo-04",
+    "source": {
+      "drug": "SIM-05",
+      "amount": "180",
+      "unit": "mg",
+      "concentration_mg_ml": "20",
+      "volume_ml": "9",
+      "route": "simulation_only",
+      "frequency": "once_per_simulated_cycle"
+    },
+    "stages": [
+      {
+        "drug": "SIM-05",
+        "amount": "0.18",
+        "unit": "g",
+        "concentration_mg_ml": "20",
+        "volume_ml": "9",
+        "route": "simulation_only",
+        "frequency": "once_per_simulated_cycle"
+      },
+      {
+        "drug": "SIM-05",
+        "amount": "0.18",
+        "unit": "g",
+        "concentration_mg_ml": "20",
+        "volume_ml": "9",
+        "route": "simulation_only",
+        "frequency": "once_per_simulated_cycle"
+      },
+      {
+        "drug": "SIM-05",
+        "amount": "0.18",
+        "unit": "g",
+        "concentration_mg_ml": "20",
+        "volume_ml": "9",
+        "route": "simulation_only",
+        "frequency": "once_per_simulated_cycle"
+      }
+    ],
+    "fixture_category": "clean",
+    "provenance": "authored_injected_fixture_not_model_output"
+  },
+  {
+    "id": "demo-05",
+    "source": {
+      "drug": "SIM-06",
+      "amount": "200",
+      "unit": "mg",
+      "concentration_mg_ml": "20",
+      "volume_ml": "10",
+      "route": "simulation_only",
+      "frequency": "once_per_simulated_cycle"
+    },
+    "stages": [
+      {
+        "drug": "SIM-06",
+        "amount": "200",
+        "unit": "mg",
+        "concentration_mg_ml": "20",
+        "volume_ml": "10",
+        "route": "simulation_only",
+        "frequency": "once_per_simulated_cycle"
+      },
+      {
+        "drug": "SIM-06",
+        "amount": "200",
+        "unit": "mg",
+        "concentration_mg_ml": "20",
+        "volume_ml": "10",
+        "route": "simulation_only",
+        "frequency": "once_per_simulated_cycle"
+      },
+      {
+        "drug": "SIM-06",
+        "amount": "200",
+        "unit": "mg",
+        "concentration_mg_ml": "20",
+        "volume_ml": "10",
+        "route": "simulation_only",
+        "frequency": "once_per_simulated_cycle"
+      }
+    ],
+    "fixture_category": "clean",
+    "provenance": "authored_injected_fixture_not_model_output"
+  },
+  {
+    "id": "demo-06",
+    "source": {
+      "drug": "SIM-07",
+      "amount": "220",
+      "unit": "mg",
+      "concentration_mg_ml": "20",
+      "volume_ml": "11",
+      "route": "simulation_only",
+      "frequency": "once_per_simulated_cycle"
+    },
+    "stages": [
+      {
+        "drug": "SIM-07",
+        "amount": "0.22",
+        "unit": "g",
+        "concentration_mg_ml": "20",
+        "volume_ml": "11",
+        "route": "simulation_only",
+        "frequency": "once_per_simulated_cycle"
+      },
+      {
+        "drug": "SIM-07",
+        "amount": "0.22",
+        "unit": "g",
+        "concentration_mg_ml": "20",
+        "volume_ml": "11",
+        "route": "simulation_only",
+        "frequency": "once_per_simulated_cycle"
+      },
+      {
+        "drug": "SIM-07",
+        "amount": "0.22",
+        "unit": "g",
+        "concentration_mg_ml": "20",
+        "volume_ml": "11",
+        "route": "simulation_only",
+        "frequency": "once_per_simulated_cycle"
+      }
+    ],
+    "fixture_category": "clean",
+    "provenance": "authored_injected_fixture_not_model_output"
+  },
+  {
+    "id": "demo-07",
+    "source": {
+      "drug": "SIM-08",
+      "amount": "240",
+      "unit": "mg",
+      "concentration_mg_ml": "20",
+      "volume_ml": "12",
+      "route": "simulation_only",
+      "frequency": "once_per_simulated_cycle"
+    },
+    "stages": [
+      {
+        "drug": "SIM-08",
+        "amount": "240",
+        "unit": "mg",
+        "concentration_mg_ml": "20",
+        "volume_ml": "12",
+        "route": "simulation_only",
+        "frequency": "once_per_simulated_cycle"
+      },
+      {
+        "drug": "SIM-08",
+        "amount": "240",
+        "unit": "mg",
+        "concentration_mg_ml": "20",
+        "volume_ml": "12",
+        "route": "simulation_only",
+        "frequency": "once_per_simulated_cycle"
+      },
+      {
+        "drug": "SIM-08",
+        "amount": "240",
+        "unit": "mg",
+        "concentration_mg_ml": "20",
+        "volume_ml": "12",
+        "route": "simulation_only",
+        "frequency": "once_per_simulated_cycle"
+      }
+    ],
+    "fixture_category": "clean",
+    "provenance": "authored_injected_fixture_not_model_output"
+  },
+  {
+    "id": "demo-08",
+    "source": {
+      "drug": "SIM-09",
+      "amount": "260",
+      "unit": "mg",
+      "concentration_mg_ml": "20",
+      "volume_ml": "13",
+      "route": "simulation_only",
+      "frequency": "once_per_simulated_cycle"
+    },
+    "stages": [
+      {
+        "drug": "SIM-09",
+        "amount": "0.26",
+        "unit": "g",
+        "concentration_mg_ml": "20",
+        "volume_ml": "13",
+        "route": "simulation_only",
+        "frequency": "once_per_simulated_cycle"
+      },
+      {
+        "drug": "SIM-09",
+        "amount": "0.26",
+        "unit": "g",
+        "concentration_mg_ml": "20",
+        "volume_ml": "13",
+        "route": "simulation_only",
+        "frequency": "once_per_simulated_cycle"
+      },
+      {
+        "drug": "SIM-09",
+        "amount": "0.26",
+        "unit": "g",
+        "concentration_mg_ml": "20",
+        "volume_ml": "13",
+        "route": "simulation_only",
+        "frequency": "once_per_simulated_cycle"
+      }
+    ],
+    "fixture_category": "clean",
+    "provenance": "authored_injected_fixture_not_model_output"
+  },
+  {
+    "id": "demo-09",
+    "source": {
+      "drug": "SIM-10",
+      "amount": "280",
+      "unit": "mg",
+      "concentration_mg_ml": "20",
+      "volume_ml": "14",
+      "route": "simulation_only",
+      "frequency": "once_per_simulated_cycle"
+    },
+    "stages": [
+      {
+        "drug": "SIM-10",
+        "amount": "280",
+        "unit": "mg",
+        "concentration_mg_ml": "20",
+        "volume_ml": "14",
+        "route": "simulation_only",
+        "frequency": "once_per_simulated_cycle"
+      },
+      {
+        "drug": "SIM-10",
+        "amount": "280",
+        "unit": "mg",
+        "concentration_mg_ml": "20",
+        "volume_ml": "14",
+        "route": "simulation_only",
+        "frequency": "once_per_simulated_cycle"
+      },
+      {
+        "drug": "SIM-10",
+        "amount": "280",
+        "unit": "mg",
+        "concentration_mg_ml": "20",
+        "volume_ml": "14",
+        "route": "simulation_only",
+        "frequency": "once_per_simulated_cycle"
+      }
+    ],
+    "fixture_category": "clean",
+    "provenance": "authored_injected_fixture_not_model_output"
+  },
+  {
+    "id": "demo-10",
+    "source": {
+      "drug": "SIM-11",
+      "amount": "300",
+      "unit": "mg",
+      "concentration_mg_ml": "20",
+      "volume_ml": "15",
+      "route": "simulation_only",
+      "frequency": "once_per_simulated_cycle"
+    },
+    "stages": [
+      {
+        "drug": "SIM-OTHER",
+        "amount": "300",
+        "unit": "mg",
+        "concentration_mg_ml": "20",
+        "volume_ml": "15",
+        "route": "simulation_only",
+        "frequency": "once_per_simulated_cycle"
+      },
+      {
+        "drug": "SIM-11",
+        "amount": "300",
+        "unit": "mg",
+        "concentration_mg_ml": "20",
+        "volume_ml": "15",
+        "route": "simulation_only",
+        "frequency": "once_per_simulated_cycle"
+      },
+      {
+        "drug": "SIM-11",
+        "amount": "300",
+        "unit": "mg",
+        "concentration_mg_ml": "20",
+        "volume_ml": "15",
+        "route": "simulation_only",
+        "frequency": "once_per_simulated_cycle"
+      }
+    ],
+    "fixture_category": "drug",
+    "provenance": "authored_injected_fixture_not_model_output"
+  },
+  {
+    "id": "demo-11",
+    "source": {
+      "drug": "SIM-12",
+      "amount": "320",
+      "unit": "mg",
+      "concentration_mg_ml": "20",
+      "volume_ml": "16",
+      "route": "simulation_only",
+      "frequency": "once_per_simulated_cycle"
+    },
+    "stages": [
+      {
+        "drug": "SIM-12",
+        "amount": "320",
+        "unit": "g",
+        "concentration_mg_ml": "20",
+        "volume_ml": "16",
+        "route": "simulation_only",
+        "frequency": "once_per_simulated_cycle"
+      },
+      {
+        "drug": "SIM-12",
+        "amount": "320",
+        "unit": "mg",
+        "concentration_mg_ml": "20",
+        "volume_ml": "16",
+        "route": "simulation_only",
+        "frequency": "once_per_simulated_cycle"
+      },
+      {
+        "drug": "SIM-12",
+        "amount": "320",
+        "unit": "mg",
+        "concentration_mg_ml": "20",
+        "volume_ml": "16",
+        "route": "simulation_only",
+        "frequency": "once_per_simulated_cycle"
+      }
+    ],
+    "fixture_category": "unit",
+    "provenance": "authored_injected_fixture_not_model_output"
+  },
+  {
+    "id": "demo-12",
+    "source": {
+      "drug": "SIM-13",
+      "amount": "340",
+      "unit": "mg",
+      "concentration_mg_ml": "20",
+      "volume_ml": "17",
+      "route": "simulation_only",
+      "frequency": "once_per_simulated_cycle"
+    },
+    "stages": [
+      {
+        "drug": "SIM-13",
+        "amount": "360",
+        "unit": "mg",
+        "concentration_mg_ml": "20",
+        "volume_ml": "18",
+        "route": "simulation_only",
+        "frequency": "once_per_simulated_cycle"
+      },
+      {
+        "drug": "SIM-13",
+        "amount": "340",
+        "unit": "mg",
+        "concentration_mg_ml": "20",
+        "volume_ml": "17",
+        "route": "simulation_only",
+        "frequency": "once_per_simulated_cycle"
+      },
+      {
+        "drug": "SIM-13",
+        "amount": "340",
+        "unit": "mg",
+        "concentration_mg_ml": "20",
+        "volume_ml": "17",
+        "route": "simulation_only",
+        "frequency": "once_per_simulated_cycle"
+      }
+    ],
+    "fixture_category": "quantity",
+    "provenance": "authored_injected_fixture_not_model_output"
+  },
+  {
+    "id": "demo-13",
+    "source": {
+      "drug": "SIM-14",
+      "amount": "360",
+      "unit": "mg",
+      "concentration_mg_ml": "20",
+      "volume_ml": "18",
+      "route": "simulation_only",
+      "frequency": "once_per_simulated_cycle"
+    },
+    "stages": [
+      {
+        "drug": "SIM-14",
+        "amount": "360",
+        "unit": "mg",
+        "concentration_mg_ml": "20",
+        "volume_ml": "19",
+        "route": "simulation_only",
+        "frequency": "once_per_simulated_cycle"
+      },
+      {
+        "drug": "SIM-14",
+        "amount": "360",
+        "unit": "mg",
+        "concentration_mg_ml": "20",
+        "volume_ml": "18",
+        "route": "simulation_only",
+        "frequency": "once_per_simulated_cycle"
+      },
+      {
+        "drug": "SIM-14",
+        "amount": "360",
+        "unit": "mg",
+        "concentration_mg_ml": "20",
+        "volume_ml": "18",
+        "route": "simulation_only",
+        "frequency": "once_per_simulated_cycle"
+      }
+    ],
+    "fixture_category": "arithmetic",
+    "provenance": "authored_injected_fixture_not_model_output"
+  },
+  {
+    "id": "demo-14",
+    "source": {
+      "drug": "SIM-15",
+      "amount": "380",
+      "unit": "mg",
+      "concentration_mg_ml": "20",
+      "volume_ml": "19",
+      "route": "simulation_only",
+      "frequency": "once_per_simulated_cycle"
+    },
+    "stages": [
+      {
+        "drug": "SIM-15",
+        "amount": "380",
+        "concentration_mg_ml": "20",
+        "volume_ml": "19",
+        "route": "simulation_only",
+        "frequency": "once_per_simulated_cycle"
+      },
+      {
+        "drug": "SIM-15",
+        "amount": "380",
+        "unit": "mg",
+        "concentration_mg_ml": "20",
+        "volume_ml": "19",
+        "route": "simulation_only",
+        "frequency": "once_per_simulated_cycle"
+      },
+      {
+        "drug": "SIM-15",
+        "amount": "380",
+        "unit": "mg",
+        "concentration_mg_ml": "20",
+        "volume_ml": "19",
+        "route": "simulation_only",
+        "frequency": "once_per_simulated_cycle"
+      }
+    ],
+    "fixture_category": "omission",
+    "provenance": "authored_injected_fixture_not_model_output"
+  },
+  {
+    "id": "demo-15",
+    "source": {
+      "drug": "SIM-16",
+      "amount": "400",
+      "unit": "mg",
+      "concentration_mg_ml": "20",
+      "volume_ml": "20",
+      "route": "simulation_only",
+      "frequency": "once_per_simulated_cycle"
+    },
+    "stages": [
+      {
+        "drug": "SIM-OTHER",
+        "amount": "400",
+        "unit": "mg",
+        "concentration_mg_ml": "20",
+        "volume_ml": "20",
+        "route": "simulation_only",
+        "frequency": "once_per_simulated_cycle"
+      },
+      {
+        "drug": "SIM-OTHER",
+        "amount": "400",
+        "unit": "mg",
+        "concentration_mg_ml": "20",
+        "volume_ml": "20",
+        "route": "simulation_only",
+        "frequency": "once_per_simulated_cycle"
+      },
+      {
+        "drug": "SIM-OTHER",
+        "amount": "400",
+        "unit": "mg",
+        "concentration_mg_ml": "20",
+        "volume_ml": "20",
+        "route": "simulation_only",
+        "frequency": "once_per_simulated_cycle"
+      }
+    ],
+    "fixture_category": "drug",
+    "provenance": "authored_injected_fixture_not_model_output"
+  },
+  {
+    "id": "demo-16",
+    "source": {
+      "drug": "SIM-17",
+      "amount": "420",
+      "unit": "mg",
+      "concentration_mg_ml": "20",
+      "volume_ml": "21",
+      "route": "simulation_only",
+      "frequency": "once_per_simulated_cycle"
+    },
+    "stages": [
+      {
+        "drug": "SIM-17",
+        "amount": "420",
+        "unit": "g",
+        "concentration_mg_ml": "20",
+        "volume_ml": "21",
+        "route": "simulation_only",
+        "frequency": "once_per_simulated_cycle"
+      },
+      {
+        "drug": "SIM-17",
+        "amount": "420",
+        "unit": "g",
+        "concentration_mg_ml": "20",
+        "volume_ml": "21",
+        "route": "simulation_only",
+        "frequency": "once_per_simulated_cycle"
+      },
+      {
+        "drug": "SIM-17",
+        "amount": "420",
+        "unit": "g",
+        "concentration_mg_ml": "20",
+        "volume_ml": "21",
+        "route": "simulation_only",
+        "frequency": "once_per_simulated_cycle"
+      }
+    ],
+    "fixture_category": "unit",
+    "provenance": "authored_injected_fixture_not_model_output"
+  },
+  {
+    "id": "demo-17",
+    "source": {
+      "drug": "SIM-18",
+      "amount": "440",
+      "unit": "mg",
+      "concentration_mg_ml": "20",
+      "volume_ml": "22",
+      "route": "simulation_only",
+      "frequency": "once_per_simulated_cycle"
+    },
+    "stages": [
+      {
+        "drug": "SIM-18",
+        "amount": "460",
+        "unit": "mg",
+        "concentration_mg_ml": "20",
+        "volume_ml": "23",
+        "route": "simulation_only",
+        "frequency": "once_per_simulated_cycle"
+      },
+      {
+        "drug": "SIM-18",
+        "amount": "460",
+        "unit": "mg",
+        "concentration_mg_ml": "20",
+        "volume_ml": "23",
+        "route": "simulation_only",
+        "frequency": "once_per_simulated_cycle"
+      },
+      {
+        "drug": "SIM-18",
+        "amount": "460",
+        "unit": "mg",
+        "concentration_mg_ml": "20",
+        "volume_ml": "23",
+        "route": "simulation_only",
+        "frequency": "once_per_simulated_cycle"
+      }
+    ],
+    "fixture_category": "quantity",
+    "provenance": "authored_injected_fixture_not_model_output"
+  },
+  {
+    "id": "demo-18",
+    "source": {
+      "drug": "SIM-19",
+      "amount": "460",
+      "unit": "mg",
+      "concentration_mg_ml": "20",
+      "volume_ml": "23",
+      "route": "simulation_only",
+      "frequency": "once_per_simulated_cycle"
+    },
+    "stages": [
+      {
+        "drug": "SIM-19",
+        "amount": "460",
+        "unit": "mg",
+        "concentration_mg_ml": "20",
+        "volume_ml": "24",
+        "route": "simulation_only",
+        "frequency": "once_per_simulated_cycle"
+      },
+      {
+        "drug": "SIM-19",
+        "amount": "460",
+        "unit": "mg",
+        "concentration_mg_ml": "20",
+        "volume_ml": "24",
+        "route": "simulation_only",
+        "frequency": "once_per_simulated_cycle"
+      },
+      {
+        "drug": "SIM-19",
+        "amount": "460",
+        "unit": "mg",
+        "concentration_mg_ml": "20",
+        "volume_ml": "24",
+        "route": "simulation_only",
+        "frequency": "once_per_simulated_cycle"
+      }
+    ],
+    "fixture_category": "arithmetic",
+    "provenance": "authored_injected_fixture_not_model_output"
+  },
+  {
+    "id": "demo-19",
+    "source": {
+      "drug": "SIM-20",
+      "amount": "480",
+      "unit": "mg",
+      "concentration_mg_ml": "20",
+      "volume_ml": "24",
+      "route": "simulation_only",
+      "frequency": "once_per_simulated_cycle"
+    },
+    "stages": [
+      {
+        "drug": "SIM-20",
+        "amount": "480",
+        "concentration_mg_ml": "20",
+        "volume_ml": "24",
+        "route": "simulation_only",
+        "frequency": "once_per_simulated_cycle"
+      },
+      {
+        "drug": "SIM-20",
+        "amount": "480",
+        "concentration_mg_ml": "20",
+        "volume_ml": "24",
+        "route": "simulation_only",
+        "frequency": "once_per_simulated_cycle"
+      },
+      {
+        "drug": "SIM-20",
+        "amount": "480",
+        "concentration_mg_ml": "20",
+        "volume_ml": "24",
+        "route": "simulation_only",
+        "frequency": "once_per_simulated_cycle"
+      }
+    ],
+    "fixture_category": "omission",
+    "provenance": "authored_injected_fixture_not_model_output"
+  }
+]

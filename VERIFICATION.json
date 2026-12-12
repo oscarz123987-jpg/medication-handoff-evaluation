@@ -1,0 +1,16 @@
+{
+  "unit_tests_passed": 7,
+  "syntax_checked": true,
+  "medhelm_integration_run": false,
+  "model_calls": 0,
+  "internal_detector_run": false,
+  "existing_reserved_accessed": false,
+  "files_sha256": {
+    "medhelm_plugin.py": "37992e130728c8786c0a15962f153f7c72aa40850d9640dd4e4cd88e67c0631d",
+    "results.json": "59b8785ba0b2618800499979ae975ff1e58e76306689d269ef1ae616209f6dbd",
+    "README.md": "afab2bb56b99e368467b1a41bdd8eb67dfaac6c68c379333612fbe02dff62914",
+    "fixtures.json": "b1f26812bb1733bf803b9f8a16afcfd2b4ee224d1d6a7678c1ae9a6499b23a2d",
+    "demo.py": "9a2c05a80807ac2209be9435ee40e32ae11c54267bcafc09ddea1f59e4022fdb",
+    "test_demo.py": "4f75d1302e52cfbe5e84b0aaf990a476fd5408a639d936a516a4822ab6da1962"
+  }
+}
