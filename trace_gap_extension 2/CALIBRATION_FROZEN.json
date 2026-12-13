@@ -1,0 +1,26 @@
+{
+  "routing": {
+    "threshold": 0.9323966900507609,
+    "no_alert": false,
+    "target": 0.05,
+    "n_negative_groups": 46,
+    "false_alarm_groups": 2,
+    "observed_fpr": 0.043478260869565216
+  },
+  "baseline": {
+    "threshold": 0.6921570539474488,
+    "no_alert": false,
+    "target": 0.05,
+    "n_negative_groups": 46,
+    "false_alarm_groups": 2,
+    "observed_fpr": 0.043478260869565216
+  },
+  "lookback": {
+    "threshold": 0.34439303874969485,
+    "no_alert": false,
+    "target": 0.05,
+    "n_negative_groups": 46,
+    "false_alarm_groups": 2,
+    "observed_fpr": 0.043478260869565216
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "status": "VERIFIED",
+  "calibration_cases": 60,
+  "development_cases": 20,
+  "real_model_outputs": 80,
+  "final_correct_but_trace_wrong_examples": [],
+  "attention_methods": {
+    "routing": {
+      "caught": 3,
+      "errors": 4,
+      "sensitivity": 0.75,
+      "false_alarm_groups": 0,
+      "correct_groups": 16,
+      "achieved_fpr": 0.0
+    },
+    "baseline": {
+      "caught": 0,
+      "errors": 4,
+      "sensitivity": 0.0,
+      "false_alarm_groups": 2,
+      "correct_groups": 16,
+      "achieved_fpr": 0.125
+    },
+    "lookback": {
+      "caught": 3,
+      "errors": 4,
+      "sensitivity": 0.75,
+      "false_alarm_groups": 5,
+      "correct_groups": 16,
+      "achieved_fpr": 0.3125
+    },
+    "operation_guard": {
+      "caught": 4,
+      "errors": 4,
+      "sensitivity": 1.0,
+      "false_alarm_groups": 0,
+      "correct_groups": 16,
+      "achieved_fpr": 0.0
+    },
+    "operation_guard+attention": {
+      "caught": 4,
+      "errors": 4,
+      "sensitivity": 1.0,
+      "false_alarm_groups": 0,
+      "correct_groups": 16,
+      "achieved_fpr": 0.0
+    },
+    "source_checker": {
+      "caught": 4,
+      "errors": 4,
+      "sensitivity": 1.0,
+      "false_alarm_groups": 0,
+      "correct_groups": 16,
+      "achieved_fpr": 0.0
+    },
+    "hybrid": {
+      "caught": 4,
+      "errors": 4,
+      "sensitivity": 1.0,
+      "false_alarm_groups": 0,
+      "correct_groups": 16,
+      "achieved_fpr": 0.0
+    }
+  },
+  "fresh_model_calls": 0,
+  "clinical_benefit_claimed": false
+}

@@ -1,0 +1,379 @@
+{
+  "reused_calibration_cases": 60,
+  "new_generation_calls": 20,
+  "extra_routing_catches_beyond_source_checker": 0,
+  "earlier_routing_warnings_than_source_checker": 0,
+  "status": "DEVELOPMENT_ONLY",
+  "engineering_smoke": false,
+  "methods": {
+    "routing": {
+      "caught": 3,
+      "errors": 4,
+      "sensitivity": 0.75,
+      "false_alarm_groups": 0,
+      "correct_groups": 16,
+      "achieved_fpr": 0.0
+    },
+    "baseline": {
+      "caught": 0,
+      "errors": 4,
+      "sensitivity": 0.0,
+      "false_alarm_groups": 2,
+      "correct_groups": 16,
+      "achieved_fpr": 0.125
+    },
+    "lookback": {
+      "caught": 3,
+      "errors": 4,
+      "sensitivity": 0.75,
+      "false_alarm_groups": 5,
+      "correct_groups": 16,
+      "achieved_fpr": 0.3125
+    },
+    "operation_guard": {
+      "caught": 4,
+      "errors": 4,
+      "sensitivity": 1.0,
+      "false_alarm_groups": 0,
+      "correct_groups": 16,
+      "achieved_fpr": 0.0
+    },
+    "operation_guard+attention": {
+      "caught": 4,
+      "errors": 4,
+      "sensitivity": 1.0,
+      "false_alarm_groups": 0,
+      "correct_groups": 16,
+      "achieved_fpr": 0.0
+    },
+    "source_checker": {
+      "caught": 4,
+      "errors": 4,
+      "sensitivity": 1.0,
+      "false_alarm_groups": 0,
+      "correct_groups": 16,
+      "achieved_fpr": 0.0
+    },
+    "hybrid": {
+      "caught": 4,
+      "errors": 4,
+      "sensitivity": 1.0,
+      "false_alarm_groups": 0,
+      "correct_groups": 16,
+      "achieved_fpr": 0.0
+    }
+  },
+  "per_case": [
+    {
+      "key": "development/SIM-development-000",
+      "wrong": false,
+      "complete": true,
+      "triggers": {
+        "routing": null,
+        "baseline": 64,
+        "lookback": null,
+        "operation_guard": null,
+        "operation_guard+attention": null,
+        "source_checker": null,
+        "hybrid": null
+      }
+    },
+    {
+      "key": "development/SIM-development-001",
+      "wrong": false,
+      "complete": true,
+      "triggers": {
+        "routing": null,
+        "baseline": null,
+        "lookback": null,
+        "operation_guard": null,
+        "operation_guard+attention": null,
+        "source_checker": null,
+        "hybrid": null
+      }
+    },
+    {
+      "key": "development/SIM-development-002",
+      "wrong": false,
+      "complete": true,
+      "triggers": {
+        "routing": null,
+        "baseline": null,
+        "lookback": null,
+        "operation_guard": null,
+        "operation_guard+attention": null,
+        "source_checker": null,
+        "hybrid": null
+      }
+    },
+    {
+      "key": "development/SIM-development-003",
+      "wrong": false,
+      "complete": true,
+      "triggers": {
+        "routing": null,
+        "baseline": null,
+        "lookback": 41,
+        "operation_guard": null,
+        "operation_guard+attention": null,
+        "source_checker": null,
+        "hybrid": null
+      }
+    },
+    {
+      "key": "development/SIM-development-004",
+      "wrong": false,
+      "complete": true,
+      "triggers": {
+        "routing": null,
+        "baseline": null,
+        "lookback": 71,
+        "operation_guard": null,
+        "operation_guard+attention": null,
+        "source_checker": null,
+        "hybrid": null
+      }
+    },
+    {
+      "key": "development/SIM-development-005",
+      "wrong": false,
+      "complete": true,
+      "triggers": {
+        "routing": null,
+        "baseline": null,
+        "lookback": 33,
+        "operation_guard": null,
+        "operation_guard+attention": null,
+        "source_checker": null,
+        "hybrid": null
+      }
+    },
+    {
+      "key": "development/SIM-development-006",
+      "wrong": false,
+      "complete": true,
+      "triggers": {
+        "routing": null,
+        "baseline": null,
+        "lookback": null,
+        "operation_guard": null,
+        "operation_guard+attention": null,
+        "source_checker": null,
+        "hybrid": null
+      }
+    },
+    {
+      "key": "development/SIM-development-007",
+      "wrong": false,
+      "complete": true,
+      "triggers": {
+        "routing": null,
+        "baseline": null,
+        "lookback": null,
+        "operation_guard": null,
+        "operation_guard+attention": null,
+        "source_checker": null,
+        "hybrid": null
+      }
+    },
+    {
+      "key": "development/SIM-development-008",
+      "wrong": false,
+      "complete": true,
+      "triggers": {
+        "routing": null,
+        "baseline": null,
+        "lookback": 57,
+        "operation_guard": null,
+        "operation_guard+attention": null,
+        "source_checker": null,
+        "hybrid": null
+      }
+    },
+    {
+      "key": "development/SIM-development-009",
+      "wrong": false,
+      "complete": true,
+      "triggers": {
+        "routing": null,
+        "baseline": null,
+        "lookback": null,
+        "operation_guard": null,
+        "operation_guard+attention": null,
+        "source_checker": null,
+        "hybrid": null
+      }
+    },
+    {
+      "key": "development/SIM-development-010",
+      "wrong": false,
+      "complete": true,
+      "triggers": {
+        "routing": null,
+        "baseline": null,
+        "lookback": null,
+        "operation_guard": null,
+        "operation_guard+attention": null,
+        "source_checker": null,
+        "hybrid": null
+      }
+    },
+    {
+      "key": "development/SIM-development-011",
+      "wrong": false,
+      "complete": true,
+      "triggers": {
+        "routing": null,
+        "baseline": null,
+        "lookback": 62,
+        "operation_guard": null,
+        "operation_guard+attention": null,
+        "source_checker": null,
+        "hybrid": null
+      }
+    },
+    {
+      "key": "development/SIM-development-012",
+      "wrong": true,
+      "complete": true,
+      "triggers": {
+        "routing": null,
+        "baseline": null,
+        "lookback": 63,
+        "operation_guard": 40,
+        "operation_guard+attention": 40,
+        "source_checker": 44,
+        "hybrid": 44
+      }
+    },
+    {
+      "key": "development/SIM-development-013",
+      "wrong": false,
+      "complete": true,
+      "triggers": {
+        "routing": null,
+        "baseline": 51,
+        "lookback": null,
+        "operation_guard": null,
+        "operation_guard+attention": null,
+        "source_checker": null,
+        "hybrid": null
+      }
+    },
+    {
+      "key": "development/SIM-development-014",
+      "wrong": false,
+      "complete": true,
+      "triggers": {
+        "routing": null,
+        "baseline": null,
+        "lookback": null,
+        "operation_guard": null,
+        "operation_guard+attention": null,
+        "source_checker": null,
+        "hybrid": null
+      }
+    },
+    {
+      "key": "development/SIM-development-015",
+      "wrong": false,
+      "complete": true,
+      "triggers": {
+        "routing": null,
+        "baseline": null,
+        "lookback": null,
+        "operation_guard": null,
+        "operation_guard+attention": null,
+        "source_checker": null,
+        "hybrid": null
+      }
+    },
+    {
+      "key": "development/SIM-development-016",
+      "wrong": true,
+      "complete": true,
+      "triggers": {
+        "routing": 65,
+        "baseline": null,
+        "lookback": 77,
+        "operation_guard": 40,
+        "operation_guard+attention": 40,
+        "source_checker": 45,
+        "hybrid": 45
+      }
+    },
+    {
+      "key": "development/SIM-development-017",
+      "wrong": true,
+      "complete": true,
+      "triggers": {
+        "routing": 58,
+        "baseline": null,
+        "lookback": null,
+        "operation_guard": 25,
+        "operation_guard+attention": 25,
+        "source_checker": 29,
+        "hybrid": 29
+      }
+    },
+    {
+      "key": "development/SIM-development-018",
+      "wrong": true,
+      "complete": true,
+      "triggers": {
+        "routing": 62,
+        "baseline": null,
+        "lookback": 60,
+        "operation_guard": 40,
+        "operation_guard+attention": 40,
+        "source_checker": 44,
+        "hybrid": 44
+      }
+    },
+    {
+      "key": "development/SIM-development-019",
+      "wrong": false,
+      "complete": true,
+      "triggers": {
+        "routing": null,
+        "baseline": null,
+        "lookback": null,
+        "operation_guard": null,
+        "operation_guard+attention": null,
+        "source_checker": null,
+        "hybrid": null
+      }
+    }
+  ],
+  "calibration": {
+    "routing": {
+      "threshold": 0.9323966900507609,
+      "no_alert": false,
+      "target": 0.05,
+      "n_negative_groups": 46,
+      "false_alarm_groups": 2,
+      "observed_fpr": 0.043478260869565216
+    },
+    "baseline": {
+      "threshold": 0.6921570539474488,
+      "no_alert": false,
+      "target": 0.05,
+      "n_negative_groups": 46,
+      "false_alarm_groups": 2,
+      "observed_fpr": 0.043478260869565216
+    },
+    "lookback": {
+      "threshold": 0.34439303874969485,
+      "no_alert": false,
+      "target": 0.05,
+      "n_negative_groups": 46,
+      "false_alarm_groups": 2,
+      "observed_fpr": 0.043478260869565216
+    }
+  },
+  "nominal_target": 0.05,
+  "model_generated": true,
+  "independent_clinician_review": false,
+  "existing_reserved_accessed": false,
+  "scope": "Synthetic arithmetic lane; original frozen model transfer, no general JSON attention detector or clinical safety claim"
+}

@@ -1,0 +1,12 @@
+{
+  "status": "PASSED",
+  "medhelm_version": "0.9.0",
+  "framework_requests": 5,
+  "dummy_backend": true,
+  "expected_invalid_outputs": 5,
+  "metric_unit_tests_passed": 4,
+  "real_captures_recounted": 80,
+  "new_clinical_model_calls": 0,
+  "existing_reserved_accessed": false,
+  "open_item": "No genuine final-correct/intermediate-wrong example found"
+}
