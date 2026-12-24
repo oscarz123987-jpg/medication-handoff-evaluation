@@ -25,4 +25,9 @@ jobs:
         run: |
           python -m compileall -q haime_trace_addon
           python -m unittest test_multiturn_pilot test_stress_pilot test_haime_trace_addon test_haime_comparison -v
-          python -m haime_trace_addon.comparison --out /tmp/CONTROLLED_COMPARISON.json
+          python -m haime_trace_addon.comparison --out controlled_comparison.json
+      - name: Upload synthetic comparison report
+        uses: actions/upload-artifact@v4
+        with:
+          name: synthetic-lineage-comparison
+          path: controlled_comparison.json
