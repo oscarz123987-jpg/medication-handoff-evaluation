@@ -67,6 +67,16 @@ The optional `fields_by_stage` lists determine when derived fields first become 
 
 The response includes `results[i].metrics` and `results[i].details.stages` plus summary counts and explicit denominators.
 
+## Controlled comparison against simpler scoring
+
+Run `python3 -m haime_trace_addon.comparison --out haime_trace_addon/CONTROLLED_COMPARISON.json` from the repository root. This is a **12-scenario scripted engineering demonstration**, not naturally produced model-output evidence. Each scenario has an independent edit-script oracle, including transient mistakes, persistent discrepancies, multiple affected fields, recurrent errors, and final-only mistakes.
+
+The report juxtaposes (1) final-record exact match, (2) binary stage-level pass/fail vectors, (3) an **independently coded full field-by-field transition baseline**, and (4) our reusable lineage-report interface. Importantly, the full fieldwise baseline can recover **the same** first-observed-error and correction events as the proposed evaluator. Consequently, this study **does not claim an algorithmic advantage over complete field-by-field checking**. Its intended value is packaging, typed event reporting, consistent field identity, explicit denominators and missing-data handling in an evaluator interface. That usefulness requires independent user testing.
+
+The comparisons with final-only and binary-stage metrics demonstrate information omitted by those **summary formats**, not information inaccessible to a user of HAIME's existing extensible infrastructure. The actual HAIME TBFact system was **not run** in this comparison, so do not describe the demonstration as an empirical win against TBFact, Microsoft model-as-judge tools, or other registered add-ons.
+
+[Comparison implementation](comparison.py) · [Independent oracle regression tests](../test_haime_comparison.py)
+
 ## What it does not yet do
 
 - It does not generate traces or integrate with HAIME/Azure blob storage/Arena. An actual add-on would need a Function App wrapper, packaging, deployment and team approval.
