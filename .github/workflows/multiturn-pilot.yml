@@ -1,4 +1,4 @@
-name: Multi-turn pilot offline tests
+name: Multi-turn handoff offline tests
 on:
   push:
     branches: [medhelm-multiturn-pilot]
@@ -6,6 +6,8 @@ on:
     paths:
       - multiturn_pilot.py
       - test_multiturn_pilot.py
+      - stress_pilot.py
+      - test_stress_pilot.py
       - .github/workflows/multiturn-pilot.yml
 jobs:
   unittest:
@@ -15,5 +17,5 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
-      - name: Run offline tests (no API calls)
-        run: python -m unittest test_multiturn_pilot -v
+      - name: Run both offline handoff test suites (no paid APIs)
+        run: python -m unittest test_multiturn_pilot test_stress_pilot -v
