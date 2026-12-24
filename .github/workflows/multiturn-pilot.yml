@@ -21,4 +21,4 @@ jobs:
         with:
           python-version: '3.11'
       - name: Run both handoff suites and HAIME-style lineage suite offline
-        run: python -m unittest test_multiturn_pilot test_stress_pilot test_haime_trace_addon -v
+        run: |\n          python -m compileall -q haime_trace_addon\n          python -m unittest test_multiturn_pilot test_stress_pilot test_haime_trace_addon -v
