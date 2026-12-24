@@ -6,6 +6,8 @@ on:
       - test_multiturn_pilot.py
       - stress_pilot.py
       - test_stress_pilot.py
+      - haime_trace_addon/**
+      - test_haime_trace_addon.py
       - .github/workflows/multiturn-pilot.yml
 concurrency:
   group: multiturn-tests-${{ github.event.pull_request.number || github.ref }}
@@ -18,5 +20,5 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
-      - name: Run both offline handoff test suites (no paid APIs)
-        run: python -m unittest test_multiturn_pilot test_stress_pilot -v
+      - name: Run both handoff suites and HAIME-style lineage suite offline
+        run: python -m unittest test_multiturn_pilot test_stress_pilot test_haime_trace_addon -v
