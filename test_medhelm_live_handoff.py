@@ -93,7 +93,7 @@ class HarnessTests(unittest.TestCase):
         needle='        else:\n            raise ValueError(f"Invalid adaptation method: {method}")'
         with tempfile.TemporaryDirectory() as directory:
             file=Path(directory)/"adapter_factory.py"
-            file.write_text("def adapter(method,tokenizer_service,adapter_spec):\n"+needle+"\n")
+            file.write_text("def adapter(method,tokenizer_service,adapter_spec):\n        if method == \"noop\":\n            pass\n"+needle+"\n")
             self.assertTrue(install(file))
             updated=file.read_text()
             compile(updated,str(file),"exec")
