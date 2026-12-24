@@ -1,6 +1,7 @@
 """Pure offline stress benchmark validation; never invokes a model API."""
 import json
 import unittest
+from decimal import Decimal
 
 from stress_pilot import (
     make_cases, fields_for, expected_record, expected_from_received,
@@ -37,8 +38,8 @@ class StressPilotTests(unittest.TestCase):
             for raw in case["source"]:
                 truth = expected_record(raw)
                 self.assertEqual(truth, case["truth"][raw["id"]])
-                self.assertEqual(float(truth["mg_per_week"]), 7 * float(truth["mg_per_day"]))
-                self.assertEqual(float(truth["ml_per_week"]), 7 * float(truth["ml_per_day"]))
+                self.assertEqual(Decimal(truth["mg_per_week"]), 7 * Decimal(truth["mg_per_day"]))
+                self.assertEqual(Decimal(truth["ml_per_week"]), 7 * Decimal(truth["ml_per_day"]))
 
     def test_perfect_run(self):
         scored = score(self.case, correct_outputs(self.case))
