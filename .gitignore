@@ -8,3 +8,7 @@ stress_pilot_results.jsonl
 stress_pilot_results.summary.json
 __pycache__/
 *.pyc
+
+# Role-based pilot C, local actual-model outputs
+role_handoff_results.jsonl
+role_handoff_results.summary.json
