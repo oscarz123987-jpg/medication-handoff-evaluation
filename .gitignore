@@ -1,0 +1,10 @@
+# Local API credentials and model-generated results: do not commit by accident
+.env
+.env.*
+!.env.example
+pilot_results.jsonl
+pilot_results.summary.json
+stress_pilot_results.jsonl
+stress_pilot_results.summary.json
+__pycache__/
+*.pyc
