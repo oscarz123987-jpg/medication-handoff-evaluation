@@ -12,3 +12,6 @@ __pycache__/
 # Role-based pilot C, local actual-model outputs
 role_handoff_results.jsonl
 role_handoff_results.summary.json
+
+# Post-hoc audit contains full raw case-level study details
+role_handoff_alias_audit.json
