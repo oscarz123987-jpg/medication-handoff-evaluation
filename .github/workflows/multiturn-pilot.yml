@@ -8,6 +8,7 @@ on:
       - test_stress_pilot.py
       - haime_trace_addon/**
       - test_haime_trace_addon.py
+      - test_haime_comparison.py
       - .github/workflows/multiturn-pilot.yml
 concurrency:
   group: multiturn-tests-${{ github.event.pull_request.number || github.ref }}
@@ -23,4 +24,5 @@ jobs:
       - name: Run both handoff suites and HAIME-style lineage suite offline
         run: |
           python -m compileall -q haime_trace_addon
-          python -m unittest test_multiturn_pilot test_stress_pilot test_haime_trace_addon -v
+          python -m unittest test_multiturn_pilot test_stress_pilot test_haime_trace_addon test_haime_comparison -v
+          python -m haime_trace_addon.comparison --out /tmp/CONTROLLED_COMPARISON.json
