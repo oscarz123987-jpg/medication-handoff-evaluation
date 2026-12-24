@@ -1,0 +1,19 @@
+name: Multi-turn pilot offline tests
+on:
+  push:
+    branches: [medhelm-multiturn-pilot]
+  pull_request:
+    paths:
+      - multiturn_pilot.py
+      - test_multiturn_pilot.py
+      - .github/workflows/multiturn-pilot.yml
+jobs:
+  unittest:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Run offline tests (no API calls)
+        run: python -m unittest test_multiturn_pilot -v
