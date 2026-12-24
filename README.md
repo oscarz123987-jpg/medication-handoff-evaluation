@@ -4,7 +4,7 @@
 
 Final-answer scoring describes the endpoint. This project also evaluates the records and calculations produced along the way, comparing direct verification with a learned procedural-attention monitor.
 
-**Follow-up stress evaluation:** The first real-model six-call pilot reported 40/40 completely correct records for both GPT-4.1 and GPT-4.1-mini, with no detected intermediate errors. We therefore added a separately specified [ten-call, 3–5-medication mixed-unit stress pilot](STRESS_PILOT.md) with [runner](stress_pilot.py) and [offline tests](test_stress_pilot.py). No real-model stress-pilot outcomes have been collected or asserted yet. Baseline and stress tests must be reported separately.\n\n## Current components
+**Follow-up stress evaluation:** The first real-model six-call pilot reported 40/40 completely correct records for both GPT-4.1 and GPT-4.1-mini, with no detected intermediate errors. We therefore added a separately specified [ten-call, 3–5-medication mixed-unit stress pilot](STRESS_PILOT.md) with [runner](stress_pilot.py) and [offline tests](test_stress_pilot.py). No real-model stress-pilot outcomes have been collected or asserted yet. Baseline and stress tests must be reported separately.\n\n**New integration candidate:** [Trace-level field-lineage evaluator](haime_trace_addon/README.md) with an offline HAIME-style job adapter, per-field error-transition reports, non-causal provenance caveats, a [candidate Azure Function wrapper](haime_trace_addon/azure_function/README.md), and [unit tests](test_haime_trace_addon.py). The public HAIME repo already supports custom evaluators; this is a narrow proposed addition, **not yet proven novel**, integrated upstream, or deployed.\n\n## Current components
 
 ### 1. Synthetic handoff fixtures
 
