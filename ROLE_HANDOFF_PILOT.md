@@ -63,3 +63,16 @@ Do not keep modifying prompts or selecting only failed examples to manufacture s
 - [role_handoff_pilot.py](role_handoff_pilot.py): generator, six isolated calls, source-aware scorer and resumable experiment.
 - [test_role_handoff_pilot.py](test_role_handoff_pilot.py): offline regression tests.
 - [Condition A](MULTITURN_PILOT.md) and [Condition B](STRESS_PILOT.md): completed earlier study designs.
+
+## Post-hoc diagnostic (added AFTER inspecting real-model outputs)
+
+For GPT-4.1 `role-001`, stage 5 changed `id` to `record_id`; this violates the declared JSON schema and made both stages 5 and 6 unscorable. An exploratory **post-hoc** analysis now reports two separate questions: (a) strict schema contract compliance, which must remain as originally scored; (b) medication-field preservation if `record_id` is unambiguously interpreted as an identifier alias. This cannot be presented as a preregistered fix or a proven medication-information error.
+
+To run **without any model calls** on saved data:
+
+```bash
+python3 -m unittest test_role_handoff_alias_audit -v
+python3 role_handoff_alias_audit.py --input role_handoff_results.jsonl --out role_handoff_alias_audit.json
+```
+
+The audit never edits the source JSONL and includes its SHA-256, saved strict score verification, model/case breakdown, raw-output checksums, strict and alternative stage statuses, and the remaining factual discrepancies. Normalization is limited to stages 5/6 and refuses ambiguous `id`/`record_id` combinations or duplicate record IDs. Do not apply this alternative scoring retroactively as though it were the original benchmark specification. Report both versions and audit the original records when making research claims.
