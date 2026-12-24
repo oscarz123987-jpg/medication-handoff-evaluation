@@ -1,7 +1,5 @@
 name: Multi-turn handoff offline tests
 on:
-  push:
-    branches: [medhelm-multiturn-pilot]
   pull_request:
     paths:
       - multiturn_pilot.py
@@ -9,6 +7,9 @@ on:
       - stress_pilot.py
       - test_stress_pilot.py
       - .github/workflows/multiturn-pilot.yml
+concurrency:
+  group: multiturn-tests-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
 jobs:
   unittest:
     runs-on: ubuntu-latest
