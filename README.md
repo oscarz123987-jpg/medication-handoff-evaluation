@@ -1,6 +1,6 @@
 # Medication Handoff Evaluation
 
-A reproducible research prototype for checking intermediate information errors, recovery and pre-completion warnings in synthetic medication-related workflows.
+> **New proposed multi-turn pilot (December 2026):** [See the six-call standalone pilot](MULTITURN_PILOT.md), [runner](multiturn_pilot.py) and [offline tests](test_multiturn_pilot.py). This work is on a review branch. It implements separate LLM calls with only the previous stage's output visible, automatic synthetic-case ground truth, and stage-by-stage error propagation scoring. **No real-model six-call results have been collected and MedHELM has not accepted an upstream integration.**\n\nA reproducible research prototype for checking intermediate information errors, recovery and pre-completion warnings in synthetic medication-related workflows.
 
 Final-answer scoring describes the endpoint. This project also evaluates the records and calculations produced along the way, comparing direct verification with a learned procedural-attention monitor.
 
