@@ -4,7 +4,7 @@
 
 Final-answer scoring describes the endpoint. This project also evaluates the records and calculations produced along the way, comparing direct verification with a learned procedural-attention monitor.
 
-## Current components
+**Follow-up stress evaluation:** The first real-model six-call pilot reported 40/40 completely correct records for both GPT-4.1 and GPT-4.1-mini, with no detected intermediate errors. We therefore added a separately specified [ten-call, 3–5-medication mixed-unit stress pilot](STRESS_PILOT.md) with [runner](stress_pilot.py) and [offline tests](test_stress_pilot.py). No real-model stress-pilot outcomes have been collected or asserted yet. Baseline and stress tests must be reported separately.\n\n## Current components
 
 ### 1. Synthetic handoff fixtures
 
