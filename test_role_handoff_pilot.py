@@ -80,8 +80,19 @@ class RoleHandoffTests(unittest.TestCase):
         outputs[2]=json.dumps(row)
         outcome=score(self.case,outputs)
         self.assertIsNone(outcome["stages"][2]["correct_against_source"])
-        self.assertEqual(outcome["stages"][2]["structural_issue"],"wrong_identity_or_group")
+        self.assertEqual(outcome["stages"][2]["structural_issue"],"unparseable_or_duplicate_identity")
         self.assertIsNone(outcome["final_pass_intermediate_failure"])
+
+    def test_unique_but_misgrouped_identifiers(self):
+        outputs=expected_outputs(self.case)
+        row=json.loads(outputs[2])
+        # Swapping IDs keeps all IDs unique, but violates current/history membership.
+        row["current"][0]["id"],row["historical"][0]["id"]=(
+            row["historical"][0]["id"],row["current"][0]["id"])
+        outputs[2]=json.dumps(row)
+        result=score(self.case,outputs)
+        self.assertIsNone(result["stages"][2]["correct_against_source"])
+        self.assertEqual(result["stages"][2]["structural_issue"],"wrong_identity_or_group")
 
     def test_text_format_error_is_unscorable_not_error(self):
         outputs=expected_outputs(self.case)
