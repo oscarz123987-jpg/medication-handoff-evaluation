@@ -48,6 +48,27 @@ class MedicationHandoffGuardedClient(MedicationHandoffLiveClient):
                             "user-provided previous handoff, preserving all facts. "
                             "Gate reason: " + str(reason)
                         )
+                    if attempt and stage == 5 and gate.last is not None:
+                        # Stage 4's accepted labeled text includes the stable
+                        # record IDs. Supplying those IDs again is redundant
+                        # information from prior model output, NOT a source
+                        # reference or a hidden answer.
+                        prior = gate.last["structured"]
+                        current_ids = [record["id"] for record in prior["current"]]
+                        historical_ids = [record["id"] for record in prior["historical"]]
+                        messages[0]["content"] += (
+                            " Stage 5 identity contract: output one JSON object "
+                            "with arrays current and historical. Every record MUST "
+                            "have an explicit id field (not inferred by order). "
+                            "Required current IDs from the accepted previous "
+                            "handoff: " + json.dumps(current_ids) +
+                            ". Required historical IDs from the accepted previous "
+                            "handoff: " + json.dumps(historical_ids) +
+                            ". Use each ID exactly once in the appropriate group; "
+                            "copy corresponding values only from the preceding "
+                            "handoff text. If unable to preserve identities and "
+                            "values, do not invent missing facts."
+                        )
                     inner=Request(
                         model=model,model_deployment=deployment,
                         messages=messages,temperature=0.0,
