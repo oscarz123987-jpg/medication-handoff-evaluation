@@ -19,7 +19,32 @@ from pathlib import Path
 from handoff_detection_comparison import score_stage
 from medhelm_intervention_comparison import prepare, validate_study, summarize
 from medhelm_handoff_guardrail import replay_diagnostics
+from role_handoff_content_audit import normalize, parse_stream
+from role_handoff_pilot import parse_json, as_map
+from collections import Counter
 
+
+
+def classify_stage5(raw, expected_source):
+    """Diagnose structural failure without inventing IDs or reparsing facts as correct."""
+    canonical, transformations, rejection = normalize(raw)
+    if rejection:
+        fragments, syntax_problem = parse_stream(raw)
+        kinds = [type(piece).__name__ for piece in fragments] if fragments is not None else []
+        return {"category": "normalization_rejected", "reason": rejection,
+                "fragment_types": kinds, "syntax_problem": syntax_problem}
+    obj = parse_json(canonical)
+    actual = as_map(obj)
+    expected = as_map(expected_source)
+    if actual is None:
+        return {"category": "identity_structure_invalid", "reason": "invalid_identity_or_group",
+                "normalizations": transformations}
+    if any(set(actual[g]) != set(expected[g]) for g in expected):
+        return {"category": "identity_set_mismatch", "reason": "missing_or_extra_record",
+                "normalizations": transformations,
+                "count_delta_by_group":{g:len(actual[g])-len(expected[g]) for g in expected}}
+    return {"category": "structurally_scorable", "reason": None,
+            "normalizations": transformations}
 
 def examine(original_rows, intervention_rows):
     originals={x["case_id"]:x for x in original_rows}
@@ -51,6 +76,7 @@ def examine(original_rows, intervention_rows):
                 raise ValueError(f"Stored score not reproducible {ident}/{arm}")
             forensic={
                 "stage_status":[x["status"] for x in check],
+                "stage5_diagnostic":classify_stage5(trace[4],original["source"]),
                 "stage_issues":[{"stage":x["stage"],"issue":x["issue"]} for x in check if x["issue"]],
                 "stage_wrong_fields":{str(x["stage"]):[str(e["id"])+"."+str(e["field"]) for e in x["errors"]] for x in check if x["errors"]},
                 "first_wrong_stage":next((x["stage"] for x in check
@@ -86,6 +112,20 @@ def examine(original_rows, intervention_rows):
         "early_first_wrong_by_stage":{
             str(i):sum(r["arms"]["early"]["first_wrong_stage"]==i for r in report)
             for i in range(1,7)
+        },
+        "stage5_detailed_reasons_by_arm":{
+            arm:dict(Counter(
+                row["arms"][arm]["stage5_diagnostic"]["category"] + ":" +
+                str(row["arms"][arm]["stage5_diagnostic"]["reason"])
+                for row in report
+                if row["arms"][arm]["stage_status"][4] == "unscorable_schema"
+            )) for arm in ("early","final")
+        },
+        "stage4_wrong_field_types_by_arm":{
+            arm:dict(Counter(
+                field.split(".",1)[1] for row in report
+                for field in row["arms"][arm]["stage_wrong_fields"].get("4",[])
+            )) for arm in ("early","final")
         },
         "stage5_issue_counts_by_arm":{
             arm:{issue:sum(any(x["stage"]==5 and x["issue"]==issue for x in row["arms"][arm]["stage_issues"]) for row in report)
