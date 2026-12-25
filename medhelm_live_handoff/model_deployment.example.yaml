@@ -1,0 +1,10 @@
+# Append this one entry to prod_env/model_deployments.yaml in a MedHELM checkout.
+# The actual evaluated model is supplied by --run-entries model=...,model_deployment=...
+# The outer harness client is separate and gets injected AutoClient.
+model_deployments:
+  - name: handoff/harness
+    model_name: handoff/harness
+    tokenizer_name: simple/tokenizer1
+    max_sequence_length: 8192
+    client_spec:
+      class_name: "medhelm_live_handoff.client.MedicationHandoffLiveClient"

@@ -1,0 +1,31 @@
+# Local API credentials and model-generated results: do not commit by accident
+.env
+.env.*
+!.env.example
+pilot_results.jsonl
+pilot_results.summary.json
+stress_pilot_results.jsonl
+stress_pilot_results.summary.json
+__pycache__/
+*.pyc
+
+# Role-based pilot C, local actual-model outputs
+role_handoff_results.jsonl
+role_handoff_results.summary.json
+
+# Post-hoc audit contains full raw case-level study details
+role_handoff_alias_audit.json
+
+# Fixed-condition follow-up model results and post-hoc content diagnostics
+role_handoff_gpt4o_mini_followup.jsonl
+role_handoff_gpt4o_mini_followup.summary.json
+role_handoff_gpt4o_mini_content_audit.json
+role_handoff_content_audit.json
+
+# Retrospective raw-trace early-vs-final comparison
+handoff_detection_comparison.json
+
+# Exploratory prospective early-vs-final correction experiments
+medhelm_intervention_results.jsonl
+medhelm_intervention_results.summary.json
+medhelm_intervention_checkpoints.jsonl

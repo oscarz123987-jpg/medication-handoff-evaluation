@@ -1,0 +1,32 @@
+name: Real MedHELM framework API smoke (no model API)
+on:
+  pull_request:
+    paths:
+      - 'medhelm_live_handoff/**'
+      - 'role_handoff_pilot.py'
+      - 'test_role_handoff_pilot.py'
+      - '.github/workflows/medhelm-real-smoke.yml'
+  workflow_dispatch:
+concurrency:
+  group: medhelm-real-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
+jobs:
+  framework:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          repository: PacificAI/medhelm
+          ref: main
+          path: external-medhelm
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install MedHELM reference framework
+        run: python -m pip install -e ./external-medhelm
+      - name: Run one-case real MedHELM types and client with deterministic fixture replay
+        env:
+          PYTHONPATH: ${{ github.workspace }}/external-medhelm/src:${{ github.workspace }}
+        run: python -m medhelm_live_handoff.real_framework_smoke
