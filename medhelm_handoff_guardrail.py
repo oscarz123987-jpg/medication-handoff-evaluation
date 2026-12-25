@@ -27,7 +27,8 @@ from decimal import Decimal, InvalidOperation
 from role_handoff_pilot import (
     SOURCE, DERIVED, as_map, derive, equal, parse_json, parse_text,
 )
-from role_handoff_content_audit import normalize
+from role_handoff_content_audit import normalize, parse_stream
+from medhelm_identity_recovery import restore_ids, IdentityRecoveryError
 
 
 class GuardrailRejection(ValueError):
@@ -78,14 +79,41 @@ def validate_no_loss(before, after, *, require_derived=False):
                 raise GuardrailRejection(f"review status changed for {ident}")
 
 
-def stage_object(raw, stage):
+def stage_object(raw, stage, previous=None, recovery_actions=None):
     if stage == 4:
         obj = parse_text(raw)
     elif stage >= 5:
         text, _, issue = normalize(raw)
-        if issue:
+        if issue == "missing_identity" and previous is not None:
+            # Recovery is strictly limited to a UNIQUE full source-field match
+            # against the immediately preceding ACCEPTED state. No truth,
+            # order-based guesses, or patient data are consulted.
+            fragments, syntax = parse_stream(raw)
+            if syntax or len(fragments) != 1 or not isinstance(fragments[0], dict):
+                raise GuardrailRejection("unsupported identity-recovery container")
+            candidate = fragments[0]
+            candidate = dict(candidate)
+            for alias, group in (("current_medications","current"),
+                                 ("historical_medications","historical")):
+                if alias in candidate:
+                    if group in candidate:
+                        raise GuardrailRejection("conflicting group keys")
+                    candidate[group] = candidate.pop(alias)
+            try:
+                obj, recovered = restore_ids(candidate, previous)
+            except IdentityRecoveryError as exc:
+                raise GuardrailRejection("missing identities not safely recoverable: "+str(exc)) from exc
+            if recovery_actions is not None:
+                for event in recovered:
+                    recovery_actions.append({
+                        "stage":stage,"id":event["id"],"field":"id",
+                        "old":None,"new":event["id"],
+                        "repair_method":"unique_prior_fingerprint",
+                    })
+        elif issue:
             raise GuardrailRejection(f"ambiguous or invalid JSON normalization: {issue}")
-        obj = parse_json(text)
+        else:
+            obj = parse_json(text)
     else:
         obj = parse_json(raw)
     if obj is None:
@@ -103,13 +131,13 @@ def check_stage(stage, raw, previous=None):
     """
     if stage not in range(1,7):
         raise ValueError("unknown stage")
-    obj = stage_object(raw, stage)
+    actions=[]
+    obj = stage_object(raw, stage, previous=previous, recovery_actions=actions)
     if stage > 1:
         if previous is None:
             raise GuardrailRejection("previous accepted state required")
         prev_obj = previous if isinstance(previous,dict) else stage_object(previous,stage-1)
         validate_no_loss(prev_obj,obj,require_derived=stage>=3)
-    actions=[]
     if stage>=2:
         for row in obj["current"]:
             ident=row["id"]
