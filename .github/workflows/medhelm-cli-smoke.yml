@@ -1,0 +1,39 @@
+name: Native MedHELM CLI replay (zero model API calls)
+on:
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - 'medhelm_live_handoff/**'
+      - '.github/workflows/medhelm-cli-smoke.yml'
+jobs:
+  replay:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          repository: PacificAI/medhelm
+          ref: main
+          path: external-medhelm
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install actual MedHELM package
+        run: python -m pip install -e ./external-medhelm
+      - name: Prepare isolated MedHELM replay registry and local adapter
+        env:
+          PYTHONPATH: ${{ github.workspace }}:${{ github.workspace }}/external-medhelm/src
+        run: |
+          python -m medhelm_live_handoff.prepare_cli_smoke --medhelm-root external-medhelm --config-root /tmp/medhelm-handoff-smoke
+      - name: Execute MedHELM CLI with one synthetic case and deterministic six-stage replay
+        env:
+          PYTHONPATH: ${{ github.workspace }}:${{ github.workspace }}/external-medhelm/src
+        run: |
+          medhelm-run --plugins medhelm_live_handoff.run_specs \
+            --run-entries 'medication_handoff_live:n_cases=1,seed=20261225,model=handoff/replay,model_deployment=handoff/replay' \
+            --suite handoff-live-replay --local-path /tmp/medhelm-handoff-smoke \
+            --max-eval-instances 1 --num-threads 1 --exit-on-error
+      - name: Show generated MedHELM output artifacts
+        run: |
+          find . /tmp/medhelm-handoff-smoke -maxdepth 5 -type f \( -name '*.json' -o -name '*stats*' \) 2>/dev/null | head -50
