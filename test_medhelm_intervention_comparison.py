@@ -134,7 +134,9 @@ class InterventionTests(unittest.TestCase):
                       timeout=1,out=out,checkpoint=cp,call=mock)
             execute([row],"sample-hash",**opts)
             modified=copy.deepcopy(row)
-            modified["outputs"][1] += " "
+            obj = json.loads(modified["outputs"][1])
+            obj["current"][0]["ml_per_dose"] = "171717"
+            modified["outputs"][1] = json.dumps(obj)
             with self.assertRaisesRegex(ValueError,"checkpoint does not match"):
                 execute([modified],"sample-hash",**opts)
 
