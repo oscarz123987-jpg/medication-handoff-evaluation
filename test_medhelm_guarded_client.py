@@ -101,6 +101,7 @@ class Tests(unittest.TestCase):
         outputs=list(self.outputs)
         invalid=json.loads(outputs[4])
         invalid["current"][0].pop("id")
+        invalid["current"][0]["drug"]="INVENTED-DRUG"
         outputs.insert(4,json.dumps(invalid))
         client=RecordedFake(outputs)
         response=cls(auto_client=client).make_request(self.req)
@@ -126,6 +127,25 @@ class Tests(unittest.TestCase):
             client.requests[6].messages[1]["content"],
             "Only previous handoff:\n"+body["outputs"][4]
         )
+
+    def test_missing_ids_recovered_without_retry_using_prior_handoff(self):
+        cls=guarded_class()
+        outputs=list(self.outputs)
+        invalid=json.loads(outputs[4])
+        for group in ("current","historical"):
+            for row in invalid[group]:
+                row.pop("id")
+        outputs[4]=json.dumps(invalid)
+        client=RecordedFake(outputs)
+        result=cls(auto_client=client).make_request(self.req)
+        self.assertTrue(result.success)
+        body=json.loads(result.completions[0].text)
+        self.assertEqual(body["model_call_count"],6)
+        self.assertTrue(any(e.get("repair_method")=="unique_prior_fingerprint"
+                            for e in body["guard_events"]))
+        self.assertEqual(len(json.loads(body["outputs"][4])["current"]),
+                         len(self.case["source"]["current"]))
+        self.assertIn('"id"',body["outputs"][4])
 
     def test_two_invalid_stage2_attempts_abort_not_invent_success(self):
         cls=guarded_class()
