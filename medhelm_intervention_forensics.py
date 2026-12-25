@@ -34,12 +34,6 @@ def examine(original_rows, intervention_rows):
             raise ValueError(f"Foreign intervention case {ident}")
         original=originals[ident]
         stage2=prepare(original)
-        if row["source_sha256"] != hashlib.sha256(
-            "".join(json.dumps(item,sort_keys=True)+"\n" for item in []).encode()
-        ).hexdigest():
-            # The source cohort hash is checked in run(); do not reconstruct
-            # bytes here because original order and whitespace matter.
-            pass
         if row["common_stage2_sha256"]!=stage2["common_stage2_sha256"]:
             raise ValueError(f"Changed shared stage-2 prefix for {ident}")
         arm_report={}
