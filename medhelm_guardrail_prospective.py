@@ -223,8 +223,9 @@ def summarize(rows):
             "unscorable_schema":statuses["unscorable_schema"],
             "aborted":statuses["aborted"],
             "model_calls":sum(v["model_calls"] for v in vals),
-            "retry_calls":sum(v["model_calls"]-len(v["accepted_outputs"]) for v in vals),
-            "repairs":sum(len(v["guard_events"]) for v in vals),
+            "retry_calls":sum(sum(x["attempt"]>1 for x in v["attempts"]) for v in vals),
+            "rejected_attempts":sum(sum(not x["accepted"] for x in v["attempts"]) for v in vals),
+            "deterministic_repair_events":sum(sum(e["event"]=="deterministic_repair" for e in v["guard_events"]) for v in vals),
         }
     g=[x["arms"]["guarded"]["primary_success"] for x in rows]
     f=[x["arms"]["final_only"]["primary_success"] for x in rows]
