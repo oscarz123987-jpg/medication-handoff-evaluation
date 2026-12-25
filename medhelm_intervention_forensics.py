@@ -51,6 +51,8 @@ def examine(original_rows, intervention_rows):
                 raise ValueError(f"Stored score not reproducible {ident}/{arm}")
             forensic={
                 "stage_status":[x["status"] for x in check],
+                "stage_issues":[{"stage":x["stage"],"issue":x["issue"]} for x in check if x["issue"]],
+                "stage_wrong_fields":{str(x["stage"]):[str(e["id"])+"."+str(e["field"]) for e in x["errors"]] for x in check if x["errors"]},
                 "first_wrong_stage":next((x["stage"] for x in check
                     if x["status"]=="factually_wrong"),None),
                 "first_unscorable_stage":next((x["stage"] for x in check
@@ -84,6 +86,15 @@ def examine(original_rows, intervention_rows):
         "early_first_wrong_by_stage":{
             str(i):sum(r["arms"]["early"]["first_wrong_stage"]==i for r in report)
             for i in range(1,7)
+        },
+        "stage5_issue_counts_by_arm":{
+            arm:{issue:sum(any(x["stage"]==5 and x["issue"]==issue for x in row["arms"][arm]["stage_issues"]) for row in report)
+                 for issue in sorted({x["issue"] for row in report for x in row["arms"][arm]["stage_issues"] if x["stage"]==5})}
+            for arm in ("early","final")
+        },
+        "stage4_wrong_cases_by_arm":{
+            arm:[row["case_id"] for row in report if row["arms"][arm]["stage_wrong_fields"].get("4")]
+            for arm in ("early","final")
         },
         "final_first_wrong_by_stage":{
             str(i):sum(r["arms"]["final"]["first_wrong_stage"]==i for r in report)
