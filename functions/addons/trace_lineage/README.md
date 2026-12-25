@@ -19,7 +19,7 @@ The sample is fictional and deliberately correct; the tests also cover wrong/cor
 
 ## 2. Integrate into a Microsoft HAIME checkout
 
-A reviewer can copy **just this directory** (rather than taking the contributor's research repository or its MedHELM branches):
+A reviewer can copy **just this directory** (rather than taking the contributor's research repository or its MedHELM branches). Check out the dedicated contributor branch first, because the default branch does not contain this package:\n\n```bash\ngit clone --branch microsoft-haime-addon https://github.com/oscarz123987-jpg/medication-handoff-evaluation.git\n```\n\nThen copy the add-on into a Microsoft checkout, assumed to sit alongside that clone:
 
 ```bash
 # From the root of the Microsoft healthcare-ai-model-evaluator checkout,
