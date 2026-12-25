@@ -21,3 +21,6 @@ role_handoff_gpt4o_mini_followup.jsonl
 role_handoff_gpt4o_mini_followup.summary.json
 role_handoff_gpt4o_mini_content_audit.json
 role_handoff_content_audit.json
+
+# Retrospective raw-trace early-vs-final comparison
+handoff_detection_comparison.json
