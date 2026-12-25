@@ -110,6 +110,14 @@ class Tests(unittest.TestCase):
         self.assertEqual(body["attempts"][4]["stage"],5)
         self.assertFalse(body["attempts"][4]["accepted"])
         self.assertTrue(body["attempts"][5]["accepted"])
+        # Source of the IDs is solely stage-4 accepted text, not the hidden
+        # synthetic reference. The retry must call out both required groups.
+        retry_system=client.requests[5].messages[0]["content"]
+        self.assertIn("Stage 5 identity contract:",retry_system)
+        for group in ("current","historical"):
+            for record in self.case["source"][group]:
+                self.assertIn(record["id"],retry_system)
+        self.assertNotIn(self.case["note"],client.requests[5].messages[1]["content"])
         self.assertTrue(body["execution_complete"])
         self.assertEqual(body["outputs"][-1],json.dumps(json.loads(self.outputs[5]),sort_keys=True))
         # The stage-6 user message must derive from the accepted retry, not
