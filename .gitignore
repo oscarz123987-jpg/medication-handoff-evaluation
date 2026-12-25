@@ -15,3 +15,9 @@ role_handoff_results.summary.json
 
 # Post-hoc audit contains full raw case-level study details
 role_handoff_alias_audit.json
+
+# Fixed-condition follow-up model results and post-hoc content diagnostics
+role_handoff_gpt4o_mini_followup.jsonl
+role_handoff_gpt4o_mini_followup.summary.json
+role_handoff_gpt4o_mini_content_audit.json
+role_handoff_content_audit.json
