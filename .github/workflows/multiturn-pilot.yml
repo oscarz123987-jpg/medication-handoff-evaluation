@@ -12,6 +12,8 @@ on:
       - test_role_handoff_alias_audit.py
       - role_handoff_content_audit.py
       - test_role_handoff_content_audit.py
+      - handoff_detection_comparison.py
+      - test_handoff_detection_comparison.py
       - medhelm_live_handoff/**
       - test_medhelm_live_handoff.py
       - haime_trace_addon/**
@@ -32,7 +34,7 @@ jobs:
       - name: Run both handoff suites and HAIME-style lineage suite offline
         run: |
           python -m compileall -q haime_trace_addon medhelm_live_handoff
-          python -m unittest test_multiturn_pilot test_stress_pilot test_haime_trace_addon test_haime_comparison test_role_handoff_pilot test_role_handoff_alias_audit test_medhelm_live_handoff test_role_handoff_content_audit -v
+          python -m unittest test_multiturn_pilot test_stress_pilot test_haime_trace_addon test_haime_comparison test_role_handoff_pilot test_role_handoff_alias_audit test_medhelm_live_handoff test_role_handoff_content_audit test_handoff_detection_comparison -v
           python -m haime_trace_addon.comparison --out controlled_comparison.json
       - name: Upload synthetic comparison report
         uses: actions/upload-artifact@v4
