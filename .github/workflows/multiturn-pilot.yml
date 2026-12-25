@@ -16,6 +16,8 @@ on:
       - test_handoff_detection_comparison.py
       - medhelm_intervention_comparison.py
       - test_medhelm_intervention_comparison.py
+      - medhelm_identity_recovery.py
+      - test_medhelm_identity_recovery.py
       - medhelm_handoff_guardrail.py
       - test_medhelm_handoff_guardrail.py
       - medhelm_live_handoff/guarded_client.py
