@@ -4,7 +4,7 @@
 
 ## Independently checked results
 
-An independent Python/Decimal implementation re-read all 50 paired case objects, verified unique IDs, independently parsed each `final_after_policy` and compared every expected source field, physical dose amount, `dose_mg`, `ml_per_dose`, and group/status against the independently supplied reference in each saved case. It treated missing or duplicated IDs as **unscorable**, not necessarily medication errors. All rederived case statuses agreed with the recorded classifications.
+An independent Python/Decimal implementation re-read all 50 paired case objects, verified unique IDs, independently regenerated all 50 synthetic source references and notes with the locked seed (matching every saved reference and the exact dataset fingerprint), parsed each `final_after_policy`, and compared every expected source field, physical dose amount, `dose_mg`, `ml_per_dose`, and group/status against the regenerated reference. It treated missing or duplicated IDs as **unscorable**, not necessarily medication errors. All rederived case statuses agreed with the recorded classifications.
 
 | Endpoint | Guarded | Final-only |
 |---|---:|---:|
