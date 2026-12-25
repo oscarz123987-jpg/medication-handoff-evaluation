@@ -290,6 +290,27 @@ def summarize(rows):
     }
 
 
+
+def plan_only(rows, digest):
+    """Offline, no-key preflight; verifies every frozen case before paid calls."""
+    prepared = [prepare(row) for row in rows]
+    final = [safe_volume_patch(row["outputs"][5], row["source"], stage=6)[1]
+             for row in rows]
+    result = {
+        "status": "PLAN_ONLY_NO_MODEL_CALLS",
+        "source_sha256": digest,
+        "cases": len(rows),
+        "stage2_repair_eligible": sum(p["early_patch"]["eligible"] for p in prepared),
+        "stage2_volume_repair_cases": sum(bool(p["early_patch"]["patched"]) for p in prepared),
+        "stage2_volume_fields_repaired": sum(len(p["early_patch"]["patched"]) for p in prepared),
+        "final_only_repair_eligible": sum(p["eligible"] for p in final),
+        "final_only_volume_repair_cases": sum(bool(p.get("patched")) for p in final),
+        "final_only_volume_fields_repaired": sum(len(p.get("patched", [])) for p in final),
+        "planned_model_calls": 8 * len(rows),
+        "note": "Diagnostic planning counts only; no downstream policy outcomes measured.",
+    }
+    return result
+
 def main(argv=None):
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument("--input", default="role_handoff_gpt4o_mini_followup.jsonl")
@@ -299,6 +320,7 @@ def main(argv=None):
     p.add_argument("--base-url", default=os.getenv("OPENAI_BASE_URL", "https://api.openai.com/v1"))
     p.add_argument("--timeout", type=int, default=300)
     p.add_argument("--model", default="gpt-4o-mini")
+    p.add_argument("--plan-only", action="store_true", help="No network, no credentials, preflight only")
     p.add_argument("--temperature", type=float, default=0.0)
     args = p.parse_args(argv)
     source = Path(args.input)
@@ -307,6 +329,9 @@ def main(argv=None):
     if len({source.resolve(),out.resolve(),checkpoints.resolve()}) != 3:
         p.error("Source/checkpoint/output paths must be different")
     rows, digest = validate_study(source.read_bytes())
+    if args.plan_only:
+        print(json.dumps(plan_only(rows, digest), indent=2, sort_keys=True))
+        return
     key = os.getenv(args.key_env)
     if not key:
         p.error(f"Missing private API key in {args.key_env}")
