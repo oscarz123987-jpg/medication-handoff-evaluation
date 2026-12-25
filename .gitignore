@@ -24,3 +24,8 @@ role_handoff_content_audit.json
 
 # Retrospective raw-trace early-vs-final comparison
 handoff_detection_comparison.json
+
+# Exploratory prospective early-vs-final correction experiments
+medhelm_intervention_results.jsonl
+medhelm_intervention_results.summary.json
+medhelm_intervention_checkpoints.jsonl
