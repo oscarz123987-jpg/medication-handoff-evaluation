@@ -1,0 +1,37 @@
+{
+  "job_id": "synthetic-lineage-demo",
+  "metrics_type": "trace_lineage",
+  "model_run": {
+    "dataset": {
+      "instances": [
+        {
+          "id": "fictional-001",
+          "references": [
+            {
+              "output": {
+                "records": [
+                  {
+                    "id": "RX01",
+                    "drug": "Fictional-A",
+                    "dose_mg": "5",
+                    "route": "oral"
+                  }
+                ],
+                "numeric_fields": [
+                  "dose_mg"
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "results": [
+      {
+        "completions": {
+          "text": "{\"stages\":[{\"stage_id\":\"extract\",\"records\":[{\"id\":\"RX01\",\"drug\":\"Fictional-A\",\"dose_mg\":\"5\",\"route\":\"oral\"}]},{\"stage_id\":\"handoff\",\"records\":[{\"id\":\"RX01\",\"drug\":\"Fictional-A\",\"dose_mg\":\"5\",\"route\":\"oral\"}]},{\"stage_id\":\"final\",\"records\":[{\"id\":\"RX01\",\"drug\":\"Fictional-A\",\"dose_mg\":\"5\",\"route\":\"oral\"}]}]}"
+        }
+      }
+    ]
+  }
+}
