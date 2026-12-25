@@ -95,6 +95,30 @@ class Tests(unittest.TestCase):
         self.assertIn("Gate reason:",client.requests[2].messages[0]["content"])
         self.assertNotIn(self.case["note"],client.requests[2].messages[1]["content"])
 
+    def test_stage5_identity_loss_retried_before_final(self):
+        """A corrupted reconstruction is not allowed to poison the final call."""
+        cls=guarded_class()
+        outputs=list(self.outputs)
+        invalid=json.loads(outputs[4])
+        invalid["current"][0].pop("id")
+        outputs.insert(4,json.dumps(invalid))
+        client=RecordedFake(outputs)
+        response=cls(auto_client=client).make_request(self.req)
+        self.assertTrue(response.success)
+        body=json.loads(response.completions[0].text)
+        self.assertEqual(body["model_call_count"],7)
+        self.assertEqual(body["attempts"][4]["stage"],5)
+        self.assertFalse(body["attempts"][4]["accepted"])
+        self.assertTrue(body["attempts"][5]["accepted"])
+        self.assertTrue(body["execution_complete"])
+        self.assertEqual(body["outputs"][-1],json.dumps(json.loads(self.outputs[5]),sort_keys=True))
+        # The stage-6 user message must derive from the accepted retry, not
+        # the rejected/identity-less stage-5 completion.
+        self.assertEqual(
+            client.requests[6].messages[1]["content"],
+            "Only previous handoff:\n"+body["outputs"][4]
+        )
+
     def test_two_invalid_stage2_attempts_abort_not_invent_success(self):
         cls=guarded_class()
         outputs=list(self.outputs)
