@@ -87,12 +87,24 @@ class GuardrailTests(unittest.TestCase):
         self.assertIn('"id"',g.last["accepted_text"])
         self.assertEqual(g.stage,5)
 
-    def test_stage5_missing_identity_no_fabricated_recovery(self):
+    def test_stage5_missing_identity_recovers_only_from_previous_accepted_output(self):
+        g=HandoffGuardrail()
+        for i in range(1,5):
+            g.accept(i,self.raw[i-1])
+        obj=json.loads(self.raw[4])
+        recovered_id=obj["current"][0].pop("id")
+        text=g.accept(5,json.dumps(obj))
+        self.assertEqual(json.loads(text)["current"][0]["id"],recovered_id)
+        self.assertTrue(any(e.get("repair_method")=="unique_prior_fingerprint" for e in g.events))
+        self.assertEqual(g.stage,5)
+
+    def test_stage5_ambiguous_or_changed_fingerprint_rejected(self):
         g=HandoffGuardrail()
         for i in range(1,5):
             g.accept(i,self.raw[i-1])
         obj=json.loads(self.raw[4])
         obj["current"][0].pop("id")
+        obj["current"][0]["drug"]="INVENTED-DRUG"
         with self.assertRaises(GuardrailRejection):
             g.accept(5,json.dumps(obj))
         self.assertEqual(g.stage,4)
